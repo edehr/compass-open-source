@@ -1,0 +1,102 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: EdEHR Compass
+  structure:
+    - type: section
+      key: section-2
+      title: Getting Started
+      path: getting-started
+      default: true
+      children:
+        - type: space
+          key: space-2
+          title: Getting Started
+          path: getting-started
+          default: true
+          content:
+            directory: ./Getting Started
+    - type: section
+      key: section-1
+      title: User Guides
+      path: user-guides
+      description: ""
+      children:
+        - type: space
+          key: space-1
+          title: User Guides
+          path: user-guides
+          default: true
+          content:
+            directory: ./User Guides
+    - type: section
+      key: section-3
+      title: Planning & Governance
+      path: planning-and-governance
+      children:
+        - type: space
+          key: space-3
+          title: Planning & Governance
+          path: planning-and-governance
+          default: true
+          content:
+            directory: ./Planning-Governance
+    - type: section
+      key: section-4
+      title: Legal & Compliance
+      path: legal-and-compliance
+      children:
+        - type: space
+          key: space-4
+          title: Legal & Compliance
+          path: legal-and-compliance
+          default: true
+          content:
+            directory: ./Legal-Compliance
+    - type: section
+      key: section-5
+      title: Educational Implementation
+      path: educational-implementation
+      children:
+        - type: space
+          key: space-5
+          title: Educational Implementation
+          path: educational-implementation
+          default: true
+          content:
+            directory: ./Educational Implementation
+    - type: section
+      key: section-6
+      title: Developments & Updates
+      path: developments-and-updates
+      children:
+        - type: space
+          key: space-6
+          title: Developments & Updates
+          path: developments-and-updates
+          default: true
+          content:
+            directory: ./Developments-Updates
+    - type: section
+      key: section-7
+      title: "Resources "
+      path: resources
+      children:
+        - type: space
+          key: space-7
+          title: "Resources "
+          path: resources-and-case-studies
+          default: true
+          content:
+            directory: ./Resources
+    - type: section
+      key: section-8
+      title: Community
+      path: community
+      children:
+        - type: space
+          key: space-8
+          title: Community
+          path: community
+          default: true
+          content:
+            directory: ./Community
