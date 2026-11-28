@@ -21,7 +21,7 @@ You can access Case Studies in two ways:
 * [**Linking Case Study to a Learning Object**](linking-case-study-to-a-learning-object.md) — How to connect a Case Study to a Learning Object so students can access it through an activity.
 * [**Editing Case Studies**](editing-case-studies.md) — How to modify case study properties, such as name, patient data, tags, and description.
 * [**Case Study Management**](case-study-management.md) — Viewing, importing, downloading, and sharing Case Studies, plus tips for keeping a change log.
-* [**Medication Verification**](../../ehr-reference/medication-verification.md) — How to attach a 24-hour verification record to a medication order in a case study, including setting verification status, notes, and how simulation time affects expiry.
+* [**Medication Verification**](../../student-guides/patient-chart-workflow/medication-verification.md) — How to attach a 24-hour verification record to a medication order in a case study, including setting verification status, notes, and how simulation time affects expiry.
 * [**Converting Measurement Units**](converting-measurement-units.md) — How to bulk-convert stored numeric values between metric and imperial units to match your institution's measurement system setting.
 
-For editing the EHR/LIS content itself, see [Editing EHR/LIS Content](../editing-ehr-lis-content/README.md).
+For editing the EHR/LIS content itself, see [Editing EHR/LIS Content](../editing-ehr-lis-content/).

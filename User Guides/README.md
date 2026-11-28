@@ -4,8 +4,6 @@
 
 Welcome to the EdEHR User Guides section. These guides are organized by role to help you quickly find the most relevant information for your needs.
 
-
-
 ### Role-Based Documentation
 
 EdEHR serves several distinct user roles, each with different responsibilities and needs:
@@ -18,15 +16,13 @@ EdEHR serves several distinct user roles, each with different responsibilities a
 
 Faculty and instructors will find comprehensive resources for effectively incorporating EdEHR into their teaching:
 
-* [Accessing the Instructor Dashboard](instructor-dashboard.md)
-* [Reviewing Student Submissions](evaluating-student-work.md)
+* [Accessing the Instructor Dashboard](instructor-guides/instructor-dashboard/)
+* [Reviewing Student Submissions](instructor-guides/instructor-dashboard/evaluating-student-work.md)
 * Providing Feedback
-* [Managing Course Activities](managing-activities.md)
-* [Grading Strategies and Rubrics](evaluating-student-work.md#evaluation-panel)
+* [Managing Course Activities](instructor-guides/instructor-dashboard/managing-activities.md)
+* [Grading Strategies and Rubrics](instructor-guides/instructor-dashboard/evaluating-student-work.md#evaluation-panel)
 
 → Faculty Implementation Strategies for pedagogical approaches and integration techniques
-
-
 
 ***
 

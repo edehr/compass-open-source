@@ -44,7 +44,6 @@ This page walks you through the steps for accessing your instructor functions in
 * Look for instructor-specific options like class list access and activity management
 * If you see a student view instead, check your role assignment in the LMS
 
-Once you are in the instructor interface, see [Activity Page (Instructor View)](../page-reference/lms-instructor-activity.md) for a full walkthrough of everything available to you there.
+Once you are in the instructor interface, see [Activity Page (Instructor View)](instructor-dashboard/lms-instructor-activity.md) for a full walkthrough of everything available to you there.
 {% endstep %}
 {% endstepper %}
-

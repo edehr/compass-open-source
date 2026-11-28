@@ -5,7 +5,7 @@ From the Case Study page **Content** tab, click **Edit in EHR**. You can also cl
 Once you are in the EHR interface, notice the pink-colored case study bar — this confirms you are in Case Study edit mode. Click any specific form you would like to add or edit details on.
 
 {% hint style="info" %}
-As a course designer, you use the same charting screens and form controls students do — see [Patient Chart](../../student-guides/patient-chart-workflow.md) for how those controls work. You're using them here to build out the story the case study tells, rather than to chart as a provider.
+As a course designer, you use the same charting screens and form controls students do — see [Patient Chart](../../student-guides/patient-chart-workflow/) for how those controls work. You're using them here to build out the story the case study tells, rather than to chart as a provider.
 {% endhint %}
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-23/cd52314a-4414-46ce-80c9-994642237312/ascreenshot.jpeg?tl_px=0,4\&br_px=1376,773\&force_format=jpeg\&q=100\&width=1120.0\&wat=1\&wat_opacity=0.7\&wat_gravity=northwest\&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png\&wat_pad=52,276)
@@ -52,7 +52,7 @@ Click **Edit** to open the **Edit record header** dialog:
 
 Click **Save** to apply your changes to that entry's record header. If you cancel the entry itself, the record header editor closes too.
 
-Date fields on the form, such as a medication order's start day, have their own editor. See [Date Fields](../../ehr-reference/chart-fields/date-fields.md), and [Chart Field Types](../../ehr-reference/chart-fields/chart-field-types.md) for the other kinds of fields you can enter.
+Date fields on the form, such as a medication order's start day, have their own editor. See [Date Fields](../../student-guides/patient-chart-workflow/chart-field-types/date-fields.md), and [Chart Field Types](../../student-guides/patient-chart-workflow/chart-field-types/) for the other kinds of fields you can enter.
 
 ![Record header updated to show Day: 0, 1030 - Aaliyah Khan, RN](../../.gitbook/assets/record-header-updated.png)
 

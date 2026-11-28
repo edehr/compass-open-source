@@ -11,7 +11,7 @@ A Learning Object can carry a small set of **resource files**, such as readings,
 
 Resource files are separate from the EHR files on the [Managing EHR Files](../managing-ehr-files.md) page. They never appear on the Files page or in the EHR file picker. They belong to one Learning Object only.
 
----
+***
 
 ## The Resources Tab
 
@@ -29,15 +29,15 @@ Each resource in the list shows:
 
 When Course Designer mode is enabled, each row also has these buttons:
 
-| Button | What it does |
-|---|---|
-| **Edit** (pencil icon) | Change the title and description in place, then **Save** or **Cancel**. The file itself cannot be replaced; to change the file, delete the resource and upload a new one. |
-| **Move up / Move down** (chevron icons) | Change the order of the list. Students see the resources in this order. |
-| **Delete** (trash icon) | Removes the resource after you confirm. Students can no longer download it. This cannot be undone. |
+| Button                                  | What it does                                                                                                                                                              |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Edit** (pencil icon)                  | Change the title and description in place, then **Save** or **Cancel**. The file itself cannot be replaced; to change the file, delete the resource and upload a new one. |
+| **Move up / Move down** (chevron icons) | Change the order of the list. Students see the resources in this order.                                                                                                   |
+| **Delete** (trash icon)                 | Removes the resource after you confirm. Students can no longer download it. This cannot be undone.                                                                        |
 
 If the Learning Object has no resources, the tab shows "No resources have been added to this Learning Object."
 
----
+***
 
 ## Adding a Resource
 
@@ -52,12 +52,12 @@ In Course Designer mode, the tab shows the allowed file types and size limits ab
 
 This is a new feature, so its limits are deliberately tight:
 
-| Limit | Value |
-|---|---|
-| Size of each file | 2 MB |
-| Number of files per Learning Object | 5 |
-| Total size per Learning Object | 10 MB |
-| Allowed file types | PDF, images (JPEG, PNG, GIF, TIFF, BMP), text (TXT), and JSON |
+| Limit                               | Value                                                         |
+| ----------------------------------- | ------------------------------------------------------------- |
+| Size of each file                   | 2 MB                                                          |
+| Number of files per Learning Object | 5                                                             |
+| Total size per Learning Object      | 10 MB                                                         |
+| Allowed file types                  | PDF, images (JPEG, PNG, GIF, TIFF, BMP), text (TXT), and JSON |
 
 When a Learning Object reaches the maximum number of files, the **Add a resource** button is replaced by a message until you delete a resource. A file that is too large, is the wrong type, or would exceed the total size is refused, and a message explains why.
 
@@ -65,18 +65,18 @@ When a Learning Object reaches the maximum number of files, the **Add a resource
 If you need more room for resource files, contact EdEHR.
 {% endhint %}
 
----
+***
 
 ## Where Students and Instructors See Resources
 
 Resources appear only when the Learning Object has at least one. If there are none, these sections are hidden.
 
-| Who | Where |
-|---|---|
-| **Students** | In the **Instructions** dialog inside the EHR, below the instructions. See [Finding Student Instructions](../../student-guides/students-getting-started/finding-student-instructions.md). |
-| **Students** | In the **Resources** row of their [Activity page](../../student-guides/courses-and-activities/lms-student-activity.md). |
-| **Instructors** | On the **Resources** tab of the Learning Object page, without the editing buttons or the Add a resource section. |
-| **Instructors** | In the **Resources** card on the Content tab of the [Activity page](../../page-reference/lms-instructor-activity.md). |
+| Who             | Where                                                                                                                                                                                           |
+| --------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Students**    | In the **Instructions** dialog inside the EHR, below the instructions. See [Finding Student Instructions](../../student-guides/navigating-the-edehr-interface/finding-student-instructions.md). |
+| **Students**    | In the **Resources** row of their [Activity page](../../student-guides/navigating-the-student-workspace/lms-student-activity.md).                                                               |
+| **Instructors** | On the **Resources** tab of the Learning Object page, without the editing buttons or the Add a resource section.                                                                                |
+| **Instructors** | In the **Resources** card on the Content tab of the [Activity page](../../instructor-guides/instructor-dashboard/lms-instructor-activity.md).                                                   |
 
 ![Resources tab as an instructor sees it, showing the student access note and two PDF resources whose titles are download links, with no editing buttons](../../.gitbook/assets/lo-resources-tab-instructor.png)
 
@@ -84,7 +84,7 @@ Students and instructors can only download resources. They cannot add, edit, reo
 
 Because a Learning Object can be shared by many activities, adding or removing a resource changes what students in all of those activities see.
 
----
+***
 
 ## Duplicating, Exporting and Importing
 
@@ -98,7 +98,7 @@ If a file cannot be copied, exported or imported, the Learning Object is still c
 
 Deleting a Learning Object also deletes its resource files.
 
----
+***
 
 ## Related Topics
 

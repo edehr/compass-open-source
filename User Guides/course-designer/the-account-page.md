@@ -10,15 +10,11 @@ With Course Designer Mode enabled, a new **Account** page appears in your EdEHR 
 Changes made on the Account Page take effect immediately for all users in your EdEHR instance. Coordinate with your team before making changes that affect shared content or simulation settings.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/Screenshot 2025-07-07 at 11.48.43 AM.png" alt=""><figcaption></figcaption></figure>
-
 ***
 
 ## Formulary (Medications)
 
 The Formulary lets you manage the medication database for your entire EdEHR instance. Any changes you make here apply instantly across every course and scenario — use this when you need to standardize or update the medication options available to students program-wide.
-
-<figure><img src="../.gitbook/assets/Screenshot 2025-07-07 at 11.53.28 AM.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -31,8 +27,6 @@ Constants let you fine-tune key simulation values that apply across your EdEHR i
 * **tubeSuction** — Establishes the default suction setting for chest tube profiles (e.g., 20 cm H2O). This is the standard value used when simulating chest tube management scenarios.
 
 Before saving any changes, you will be asked to acknowledge that all modifications are logged for tracking purposes.
-
-<figure><img src="../.gitbook/assets/Screenshot 2025-07-07 at 11.52.38 AM.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

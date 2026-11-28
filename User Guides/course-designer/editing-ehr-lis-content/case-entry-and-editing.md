@@ -30,7 +30,7 @@ Click any item to jump straight to the guide you need.
    2. Copy and paste the medication name directly from the list to ensure barcode compatibility.
    3. Enter the dose, route, and any other required details.
 5. Set the record header to the provider who should appear to have ordered it (e.g., a Doctor for the order, a Nurse for administration) — see [Editing the Record Header](editing-ehr-content.md#editing-the-record-header-when-and-who).
-6. Save your changes. If you are editing a record that was already saved, EdEHR will prompt you with a **Reason for Change** dialog — select a change type and enter a reason before the change is committed. This is the same amendment process students experience. See [Amendments: Editing Existing Records](../../student-guides/amendments.md) for how the dialog works.
+6. Save your changes. If you are editing a record that was already saved, EdEHR will prompt you with a **Reason for Change** dialog — select a change type and enter a reason before the change is committed. This is the same amendment process students experience. See [Amendments: Editing Existing Records](../../student-guides/patient-chart-workflow/amendments.md) for how the dialog works.
 7. (Optional) If the medication isn’t in the library, document your process and notify your admin or support contact.
 
 {% hint style="info" %}
@@ -39,7 +39,7 @@ Tip: For barcode scanning, always use the exact medication name and dose as in y
 
 ***
 
-## Entering Lab or Imaging Results&#x20;
+## Entering Lab or Imaging Results
 
 Step-by-Step Guide:
 
@@ -58,7 +58,7 @@ Tip: Make sure each lab or imaging result has a matching requisition for realism
 
 ***
 
-## Assigning or Editing MRNs&#x20;
+## Assigning or Editing MRNs
 
 Step-by-Step Guide:
 
