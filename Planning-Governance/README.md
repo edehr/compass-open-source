@@ -26,4 +26,4 @@ How EdEHR Compass is managed and who is involved:
 
 ## Where to Start
 
-If you're new to EdEHR, the [Adoption Readiness](../Getting%20Started/next-steps/adoption-readiness.md) page in Getting Started provides a high-level overview of what the adoption journey involves. The [Assessing Institutional Readiness](strategic-planning/assessing-institutional-readiness.md) page here is a natural next step for a structured readiness assessment.
+If you're new to EdEHR, the [Adoption Readiness](https://github.com/edehr/compass-edehr/tree/main/Getting%20Started/next-steps/adoption-readiness.md) page in Getting Started provides a high-level overview of what the adoption journey involves. The [Assessing Institutional Readiness](strategic-planning/assessing-institutional-readiness.md) page here is a natural next step for a structured readiness assessment.
