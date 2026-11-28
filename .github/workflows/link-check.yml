@@ -1,0 +1,39 @@
+name: Link Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Weekly sweep for link rot on external sites that isn't tied to any edit.
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  internal-links:
+    name: Internal file links
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify relative markdown links resolve to real files
+        run: python3 .github/scripts/check_internal_links.py
+
+  external-links:
+    name: External links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check external links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --verbose --no-progress --exclude-path '.git' '**/*.md'
+          # Block merges only on the periodic sweep -- external sites can be
+          # flaky or rate-limit CI, so treat push/PR runs as an early warning
+          # (still visible on the check) rather than a hard gate.
+          fail: ${{ github.event_name == 'schedule' }}
+          token: ${{ secrets.GITHUB_TOKEN }}
