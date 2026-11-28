@@ -52,7 +52,7 @@ This guide was built specifically to support you through these steps. Across the
 
 ## Assessing Your Institution's Readiness
 
-Before committing to adoption, a structured readiness assessment can help identify where your institution stands and what preparation is needed. The SCORS framework (Simulation Culture Organizational Readiness Survey) provides a lens to evaluate preparedness across several dimensions, including strategic alignment, faculty and student adoption readiness, financial and IT commitment, and long-term sustainability practices. A detailed walkthrough of this framework is available in the [Assessing Institutional Readiness](../../Planning-Governance/strategic-planning/assessing-institutional-readiness.md) page within the Strategic Planning section.
+Before committing to adoption, a structured readiness assessment can help identify where your institution stands and what preparation is needed. The SCORS framework (Simulation Culture Organizational Readiness Survey) provides a lens to evaluate preparedness across several dimensions, including strategic alignment, faculty and student adoption readiness, financial and IT commitment, and long-term sustainability practices. A detailed walkthrough of this framework is available in the [Assessing Institutional Readiness](https://github.com/edehr/compass-edehr/blob/main/Planning-Governance/strategic-planning/assessing-institutional-readiness.md) page within the Strategic Planning section.
 
 ## A Realistic Timeline
 
