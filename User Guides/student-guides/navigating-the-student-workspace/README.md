@@ -38,7 +38,7 @@ Clicking "All Courses" shows every course where you’ve used EdEHR. Click a cou
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-24/5023b369-f0dc-4df6-bf4e-5c3a3b764b13/user_cropped_screenshot.webp?tl_px=0,0\&br_px=1376,408\&force_format=jpeg\&q=100\&width=1120.0\&wat=1\&wat_opacity=0.7\&wat_gravity=northwest\&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png\&wat_pad=101,87)
 
-Select a course by clicking on its name which is a link to the [**Course page.**](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/student-guides/README.md#course-page)
+Select a course by clicking on its name which is a link to the [**Course page.**](#course-page)
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-24/984cb194-ca14-431e-b91a-d96786109ecb/user_cropped_screenshot.webp?tl_px=0,0\&br_px=1376,382\&force_format=jpeg\&q=100\&width=1120.0\&wat=1\&wat_opacity=0.7\&wat_gravity=northwest\&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png\&wat_pad=257,149)
 
@@ -50,7 +50,7 @@ The course page displays the course title and description, plus a list of all ac
 
 <table><thead><tr><th width="182.76171875">Column</th><th>Meaning</th></tr></thead><tbody><tr><td><strong>Name</strong></td><td><p>Name of the Activity attached to the course.</p><p>Click to open the Activity page.</p></td></tr><tr><td>Instructions</td><td>Instructions for the activity added by your teacher</td></tr><tr><td><strong>Feedback Viewable</strong></td><td>Informs you if feedback will be shared once it's provided.</td></tr><tr><td><strong>Updated</strong></td><td>When the activity was last updated.</td></tr><tr><td><strong>Status badge</strong></td><td><ul><li><strong>Open for edit</strong> – activity is active.</li><li><strong>Submitted</strong> – you have submitted; awaiting marking.</li><li><strong>Closed for edits</strong> – work locked after submission.<br>(Instructors can later <em>Return for edits</em>; the badge will change back to Open.)</li></ul></td></tr><tr><td><strong>Go to EHR</strong></td><td>Quick link button to the EHR interface for the related activity.</td></tr></tbody></table>
 
-Click on an activity's name to select it and go to the [**Activity page**](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/student-guides/README.md#the-activity-page)
+Click on an activity's name to select it and go to the [**Activity page**](#the-activity-page)
 
 ![](https://ajeuwbhvhr.cloudimg.io/https://colony-recorder.s3.amazonaws.com/files/2025-06-24/a431f94a-c6d6-4ba2-9316-a67693747072/user_cropped_screenshot.webp?tl_px=0,0\&br_px=1376,495\&force_format=jpeg\&q=100\&width=1120.0\&wat=1\&wat_opacity=0.7\&wat_gravity=northwest\&wat_url=https://colony-recorder.s3.us-west-1.amazonaws.com/images/watermarks/FB923C_standard.png\&wat_pad=258,226)
 

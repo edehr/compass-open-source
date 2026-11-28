@@ -19,7 +19,12 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 
-REPO_URL_PREFIX = "https://github.com/edehr/compass-open-source/"
+# GitBook writes unresolvable links as GitHub URLs into whichever repo it syncs
+# with. This repo was seeded from edehr/compass-edehr, so match both.
+REPO_URL_PREFIXES = (
+    "https://github.com/edehr/compass-open-source/",
+    "https://github.com/edehr/compass-edehr/",
+)
 
 LINK_RE = re.compile(r'\[([^\]]*)\]\(([^)]+)\)')
 FENCED_CODE_RE = re.compile(r'```.*?```', re.DOTALL)
@@ -56,7 +61,7 @@ def main():
             if not target:
                 continue
 
-            if target.startswith(REPO_URL_PREFIX):
+            if target.startswith(REPO_URL_PREFIXES):
                 line_no = text[: match.start()].count("\n") + 1
                 repo_links.append((md_file, line_no, link_text, target))
                 continue

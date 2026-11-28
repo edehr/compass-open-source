@@ -4,7 +4,7 @@ This section provides supplementary resources to support your evaluation, adopti
 
 ## What You'll Find Here
 
-### [FAQ & Troubleshooting](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/frequently-asked-questions.md)
+### [FAQ & Troubleshooting](https://edehr.gitbook.io/edehr-compass/user-guides/faq-and-troubleshooting/frequently-asked-questions)
 
 The EdEHR platform FAQ is in the User Guides. It answers common questions organized by topic — including access and setup, features, privacy and compliance, accessibility, adoption, and support.
 
@@ -16,7 +16,7 @@ Questions about EdEHR Compass itself — what it is, licensing and contributions
 
 Additional resources are available throughout EdEHR Compass:
 
-* **Getting started with EdEHR?** See the [Getting Started](https://github.com/edehr/compass-edehr/tree/main/Getting%20Started/README.md) section for introductory guides and the [Adoption Readiness](https://github.com/edehr/compass-edehr/tree/main/Getting%20Started/next-steps/adoption-readiness.md) page for what to expect.
-* **Planning an implementation?** The [Strategic Planning](https://github.com/edehr/compass-edehr/tree/main/Planning-Governance/strategic-planning/assessing-institutional-readiness.md) section includes readiness assessments, timelines, and budgeting tools.
-* **Need user guides?** Role-specific guides for [students, instructors, course designers, and LMS administrators](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/README.md) are available in the User Guides section.
-* **Want to contribute?** Visit the [Community Engagement](https://github.com/edehr/compass-edehr/tree/main/Community/community-engagement.md) page to learn how to get involved.
+* **Getting started with EdEHR?** See the [Getting Started](https://edehr.gitbook.io/edehr-compass) section for introductory guides and the [Adoption Readiness](https://edehr.gitbook.io/edehr-compass/next-steps/adoption-readiness) page for what to expect.
+* **Planning an implementation?** The [Strategic Planning](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/assessing-institutional-readiness) section includes readiness assessments, timelines, and budgeting tools.
+* **Need user guides?** Role-specific guides for [students, instructors, course designers, and LMS administrators](https://edehr.gitbook.io/edehr-compass/user-guides) are available in the User Guides section.
+* **Want to contribute?** Visit the [Community Engagement](https://edehr.gitbook.io/edehr-compass/community/community-engagement) page to learn how to get involved.

@@ -21,7 +21,7 @@ The course title appears in the banner.
 | Button                       | What it does                                                                                                                                                                                                 |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Configure** (gear icon)    | Opens the Course Properties dialog. See [Courses List](course-list.md) for dialog details.                                                                                                                   |
-| **Download** (download icon) | Downloads an archive of the entire course. See [How to download all student work for a course](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/instructor-guides/download-course-archive.md). |
+| **Download** (download icon) | Downloads an archive of the entire course. See [How to download all student work for a course](https://edehr.gitbook.io/edehr-compass/user-guides/instructor-guides/instructor-dashboard/download-course-archive). |
 | **Help** (? icon)            | Opens this documentation page.                                                                                                                                                                               |
 
 The course description is shown below the banner. If no description has been entered, it displays as "(empty)".

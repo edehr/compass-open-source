@@ -22,7 +22,7 @@ To help institutions evaluate whether EdEHR is the right fit, several tools are 
 
 * **Adoption cost calculators** that estimate costs based on program size and enrolment
 * **Scalability projections** across varying enrolment levels
-* **Comparison frameworks** to evaluate EdEHR against alternative approaches (see also [EdEHR vs Other EHR Systems](https://github.com/edehr/compass-edehr/tree/main/Getting%20Started/overview/edehr-vs-other-ehr-systems.md))
+* **Comparison frameworks** to evaluate EdEHR against alternative approaches (see also [EdEHR vs Other EHR Systems](https://edehr.gitbook.io/edehr-compass/overview/edehr-vs-other-ehr-systems))
 
 These tools are designed to support institutional decision-makers — program heads, deans, IT leadership, and budget officers — in making informed choices.
 

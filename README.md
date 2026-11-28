@@ -29,8 +29,9 @@ Contributions from educators, administrators, and institutions are welcome. All 
 
 This repository is the source for the published site and stays in sync with GitBook.
 
-- Each top-level folder is a separate GitBook space, for example `User Guides/` or `Getting Started/`.
+- Each top-level folder is a separate GitBook space, for example `User Guides/` or `Getting Started/`. `gitbook-docs.yaml` describes the site's sections and maps each space to its folder. GitBook maintains it.
 - Each space's `SUMMARY.md` defines its navigation. Only pages listed in a `SUMMARY.md` are published.
-- A page's published URL comes from its place in `SUMMARY.md`, not from its path on disk. If you move a page to a different section or rename its file, add a redirect in that space's `.gitbook.yaml`.
+- A page's published URL comes from its place in `SUMMARY.md`, not from its path on disk. If you move a page to a different section or rename its file, add a redirect in that space's `.gitbook.yaml`, mapping the old URL path to the new file path (ending in `.md`).
+- Links between spaces must use the published site URL (`https://edehr.gitbook.io/edehr-compass/...`). GitBook can't resolve a relative link into another space and turns it into a GitHub URL.
 - Images live in each space's `.gitbook/assets/` folder. Use standard markdown for images and links.
 - A link check runs on every push and pull request (`.github/scripts/check_internal_links.py`).

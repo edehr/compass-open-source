@@ -1,38 +1,38 @@
 root: ./
 
 redirects:
-  course-designer/working-with-case-studies/case-entry-and-editing: course-designer/editing-ehr-lis-content/case-entry-and-editing
+  course-designer/working-with-case-studies/case-entry-and-editing: course-designer/editing-ehr-lis-content/case-entry-and-editing.md
 
   # LMS Admin: Setting Up EdEHR in Your LMS reorg
-  lms-admin/moodle: lms-admin/setting-up-edehr-in-your-lms/moodle
-  lms-admin/brightspace-d2l: lms-admin/setting-up-edehr-in-your-lms/brightspace-d2l
-  lms-admin/schoology: lms-admin/setting-up-edehr-in-your-lms/schoology
+  lms-admin/moodle: lms-admin/setting-up-edehr-in-your-lms/moodle.md
+  lms-admin/brightspace-d2l: lms-admin/setting-up-edehr-in-your-lms/brightspace-d2l.md
+  lms-admin/schoology: lms-admin/setting-up-edehr-in-your-lms/schoology.md
 
   # Course Designer: Learning Objectives -> Learning Objects terminology rename
-  course-designer/working-with-learning-objectives: course-designer/working-with-learning-objects
-  course-designer/working-with-learning-objectives/creating-learning-objectives: course-designer/working-with-learning-objects/creating-learning-objects
-  course-designer/working-with-learning-objectives/editing-learning-objectives: course-designer/working-with-learning-objects/editing-learning-objects
-  course-designer/working-with-learning-objectives/managing-learning-objectives: course-designer/working-with-learning-objects/managing-learning-objects
+  course-designer/working-with-learning-objectives: course-designer/working-with-learning-objects/README.md
+  course-designer/working-with-learning-objectives/creating-learning-objectives: course-designer/working-with-learning-objects/creating-learning-objects.md
+  course-designer/working-with-learning-objectives/editing-learning-objectives: course-designer/working-with-learning-objects/editing-learning-objects.md
+  course-designer/working-with-learning-objectives/managing-learning-objectives: course-designer/working-with-learning-objects/managing-learning-objects.md
 
   # Student Guides reorg
-  student-guides/students-getting-started/navigating-the-edehr-interface: student-guides/navigating-the-edehr-interface
-  student-guides/students-getting-started/clinical-tasks-cheat-sheets: student-guides/patient-chart-workflow/clinical-tasks-cheat-sheets
-  student-guides/scanning-medications-in-edehr: student-guides/patient-chart-workflow/scanning-medications-in-edehr
-  student-guides/submitting-work-and-feedback/submitting-work-and-closing-the-chart: student-guides/navigating-the-edehr-interface/submitting-work-and-closing-the-chart
-  student-guides/submitting-work-and-feedback/receiving-feedback: student-guides/navigating-the-edehr-interface/receiving-feedback
-  student-guides/students-getting-started/finding-student-instructions: student-guides/navigating-the-edehr-interface/finding-student-instructions
-  student-guides/students-getting-started/patient-search-and-selection: student-guides/navigating-the-edehr-interface/patient-search-and-selection
-  student-guides/navigating-the-student-dashboard: student-guides/navigating-the-student-workspace
+  student-guides/students-getting-started/navigating-the-edehr-interface: student-guides/navigating-the-edehr-interface/README.md
+  student-guides/students-getting-started/clinical-tasks-cheat-sheets: student-guides/patient-chart-workflow/clinical-tasks-cheat-sheets.md
+  student-guides/scanning-medications-in-edehr: student-guides/patient-chart-workflow/scanning-medications-in-edehr.md
+  student-guides/submitting-work-and-feedback/submitting-work-and-closing-the-chart: student-guides/navigating-the-edehr-interface/submitting-work-and-closing-the-chart.md
+  student-guides/submitting-work-and-feedback/receiving-feedback: student-guides/navigating-the-edehr-interface/receiving-feedback.md
+  student-guides/students-getting-started/finding-student-instructions: student-guides/navigating-the-edehr-interface/finding-student-instructions.md
+  student-guides/students-getting-started/patient-search-and-selection: student-guides/navigating-the-edehr-interface/patient-search-and-selection.md
+  student-guides/navigating-the-student-dashboard: student-guides/navigating-the-student-workspace/README.md
 
   # Instructor Guides: Navigating the Instructor Workspace reorg
-  instructor-guides/managing-activities: instructor-guides/instructor-dashboard/managing-activities
-  instructor-guides/managing-class-lists: instructor-guides/instructor-dashboard/managing-class-lists
-  instructor-guides/evaluating-student-work: instructor-guides/instructor-dashboard/evaluating-student-work
-  instructor-guides/skills-assessment-mode: instructor-guides/instructor-dashboard/skills-assessment-mode
-  instructor-guides/instructor-tools-and-navigation: instructor-guides/instructor-dashboard/instructor-tools-and-navigation
-  page-reference/lms-instructor-activity: instructor-guides/instructor-dashboard/lms-instructor-activity
+  instructor-guides/managing-activities: instructor-guides/instructor-dashboard/managing-activities.md
+  instructor-guides/managing-class-lists: instructor-guides/instructor-dashboard/managing-class-lists.md
+  instructor-guides/evaluating-student-work: instructor-guides/instructor-dashboard/evaluating-student-work.md
+  instructor-guides/skills-assessment-mode: instructor-guides/instructor-dashboard/skills-assessment-mode.md
+  instructor-guides/instructor-tools-and-navigation: instructor-guides/instructor-dashboard/instructor-tools-and-navigation.md
+  page-reference/lms-instructor-activity: instructor-guides/instructor-dashboard/lms-instructor-activity.md
 
   # In-app help links that still use old page-reference paths
-  page-reference/lms-student-activity: student-guides/navigating-the-student-workspace/lms-student-activity
-  page-reference/course: instructor-guides/instructor-dashboard/course
-  page-reference/courses: instructor-guides/instructor-dashboard/course-list
+  page-reference/lms-student-activity: student-guides/navigating-the-student-workspace/lms-student-activity.md
+  page-reference/course: instructor-guides/instructor-dashboard/course.md
+  page-reference/courses: instructor-guides/instructor-dashboard/course-list.md

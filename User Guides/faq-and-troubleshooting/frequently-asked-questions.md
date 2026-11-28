@@ -1,6 +1,6 @@
 # FAQ & Troubleshooting
 
-Questions about the EdEHR platform -- access, privacy, features, and support. For questions about EdEHR Compass (this knowledge base), see the [EdEHR Compass FAQ](https://github.com/edehr/compass-edehr/tree/main/Resources/compass-faq.md). For questions about EdEHR Technologies -- pricing, contracts, company background, AI policy, and product roadmap -- visit [edehr.org/faq/](https://edehr.org/faq/).
+Questions about the EdEHR platform -- access, privacy, features, and support. For questions about EdEHR Compass (this knowledge base), see the [EdEHR Compass FAQ](https://edehr.gitbook.io/edehr-compass/resources/compass-faq). For questions about EdEHR Technologies -- pricing, contracts, company background, AI policy, and product roadmap -- visit [edehr.org/faq/](https://edehr.org/faq/).
 
 ***
 
@@ -176,7 +176,7 @@ Your institution retains ownership of all curriculum content created on the plat
 
 ### Has EdEHR been audited for accessibility?
 
-Yes. The EdEHR platform underwent a comprehensive independent accessibility audit targeting WCAG 2.2 Level AA conformance. All 76 identified issues were remediated. See the [Accessibility](https://github.com/edehr/compass-edehr/tree/main/Legal-Compliance/accessibility/accessibility.md) page for details.
+Yes. The EdEHR platform underwent a comprehensive independent accessibility audit targeting WCAG 2.2 Level AA conformance. All 76 identified issues were remediated. See the [Accessibility](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility) page for details.
 
 ***
 
@@ -184,7 +184,7 @@ Yes. The EdEHR platform underwent a comprehensive independent accessibility audi
 
 ### How long does it take to adopt EdEHR?
 
-It varies by institution. Key factors include your internal PIA timeline, faculty readiness, curriculum planning, and LMS integration. Most institutions find that a phased approach works better than trying to go live all at once. See the [Adoption Readiness](https://github.com/edehr/compass-edehr/tree/main/Getting%20Started/next-steps/adoption-readiness.md) page for a realistic overview.
+It varies by institution. Key factors include your internal PIA timeline, faculty readiness, curriculum planning, and LMS integration. Most institutions find that a phased approach works better than trying to go live all at once. See the [Adoption Readiness](https://edehr.gitbook.io/edehr-compass/next-steps/adoption-readiness) page for a realistic overview.
 
 ***
 

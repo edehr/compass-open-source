@@ -1,6 +1,6 @@
 # EdEHR Compass FAQ
 
-Questions about EdEHR Compass -- this knowledge base. For questions about the EdEHR platform (getting started, privacy, features, support), see the [FAQ & Troubleshooting](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/frequently-asked-questions.md) page in the User Guides.
+Questions about EdEHR Compass -- this knowledge base. For questions about the EdEHR platform (getting started, privacy, features, support), see the [FAQ & Troubleshooting](https://edehr.gitbook.io/edehr-compass/user-guides/faq-and-troubleshooting/frequently-asked-questions) page in the User Guides.
 
 ***
 
@@ -26,7 +26,7 @@ No. Compass is the documentation and guidance resource. The EdEHR platform is th
 
 No. Compass contains no student data, patient data, or sensitive personal information. Accessing it does not trigger institutional privacy requirements.
 
-For questions about PIA requirements, data storage, and privacy for the EdEHR platform itself, see the [FAQ & Troubleshooting](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/frequently-asked-questions.md) page in the User Guides.
+For questions about PIA requirements, data storage, and privacy for the EdEHR platform itself, see the [FAQ & Troubleshooting](https://edehr.gitbook.io/edehr-compass/user-guides/faq-and-troubleshooting/frequently-asked-questions) page in the User Guides.
 
 ***
 
@@ -34,11 +34,11 @@ For questions about PIA requirements, data storage, and privacy for the EdEHR pl
 
 ### Can I use EdEHR Compass content in my own institution's materials?
 
-Yes, within the terms of the [CC BY-SA 4.0 license](https://github.com/edehr/compass-edehr/tree/main/Legal-Compliance/README.md). You can freely use and adapt the content. If you modify and redistribute it, those adaptations must be shared under the same license terms and must include attribution to the EdEHR Compass contributors.
+Yes, within the terms of the [CC BY-SA 4.0 license](https://edehr.gitbook.io/edehr-compass/legal-and-compliance). You can freely use and adapt the content. If you modify and redistribute it, those adaptations must be shared under the same license terms and must include attribution to the EdEHR Compass contributors.
 
 ### Can I contribute to Compass?
 
-Yes. There is a structured contribution process through GitBook. Contributors receive onboarding on documentation standards, submit content for review, and receive attribution on contributed pages. See the [Community Engagement](https://github.com/edehr/compass-edehr/tree/main/Community/community-engagement.md) page for details.
+Yes. There is a structured contribution process through GitBook. Contributors receive onboarding on documentation standards, submit content for review, and receive attribution on contributed pages. See the [Community Engagement](https://edehr.gitbook.io/edehr-compass/community/community-engagement) page for details.
 
 ### Who reviews contributions?
 
@@ -50,7 +50,7 @@ The Compass governance team reviews all contributions before they are merged int
 
 ### Is Compass accessible?
 
-Compass is hosted on GitBook, which incorporates accessibility standards into its core infrastructure. See the [Accessibility Statement](https://github.com/edehr/compass-edehr/tree/main/Legal-Compliance/accessibility/accessibility-statement.md) for more information.
+Compass is hosted on GitBook, which incorporates accessibility standards into its core infrastructure. See the [Accessibility Statement](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility-statement) for more information.
 
 ***
 
@@ -62,7 +62,7 @@ The Compass governance team, which includes representation from BCIT, EdEHR Tech
 
 ### Is the governance team the same as EdEHR Technologies?
 
-No. The Compass governance team oversees the knowledge base and implementation resources. EdEHR Technologies manages the platform itself (development, hosting, pricing). Bryan Gilbert participates in both, but the two operate with distinct boundaries. See the [Governance](https://github.com/edehr/compass-edehr/tree/main/Planning-Governance/governance/edehr-compass-governance.md) page for details.
+No. The Compass governance team oversees the knowledge base and implementation resources. EdEHR Technologies manages the platform itself (development, hosting, pricing). Bryan Gilbert participates in both, but the two operate with distinct boundaries. See the [Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance/governance/edehr-compass-governance) page for details.
 
 ### Can my institution join the governance team?
 
