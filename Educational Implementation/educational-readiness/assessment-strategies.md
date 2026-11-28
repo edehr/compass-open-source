@@ -75,4 +75,4 @@ By using well-designed assessment strategies, you’ll not only evaluate student
 
 ***
 
-{% include "../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../.gitbook/includes/source-attribution.md" %}

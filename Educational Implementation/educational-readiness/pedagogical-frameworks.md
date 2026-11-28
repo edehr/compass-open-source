@@ -67,4 +67,4 @@ For more on curriculum integration, assessment strategies, and readiness plannin
 
 ***
 
-{% include "../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../.gitbook/includes/source-attribution.md" %}

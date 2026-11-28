@@ -54,4 +54,4 @@ By sharing these real-world examples, we hope to provide practical insights and 
 
 ***
 
-{% include "../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../.gitbook/includes/source-attribution.md" %}

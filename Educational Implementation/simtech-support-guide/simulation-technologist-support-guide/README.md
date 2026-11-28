@@ -16,8 +16,6 @@ Welcome to the Simulation Technologist Support & Educational Implementation guid
 * [Workstation Equipment and Setups](workstation-equipment-and-setups/)
 * [Equipment Connectivity](workstation-equipment-and-setups/equipment-connectivity.md)
 * [Simulation Maintenance and Integration](simulation-maintenance-and-integration.md)
-* [Troubleshooting and FAQ](../../../User%20Guides/frequently-asked-questions.md)
-
-
+* [Troubleshooting and FAQ](https://github.com/edehr/compass-edehr/tree/main/User%20Guides/frequently-asked-questions.md)
 
 Explore these pages to get the support you need for a smooth educational implementation experience.

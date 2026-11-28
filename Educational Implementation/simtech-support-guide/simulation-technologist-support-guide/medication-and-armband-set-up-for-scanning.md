@@ -86,4 +86,4 @@ To walk you through creating, labeling, and verifying barcodes for medications a
 
 By following these steps, you’ll set your learners up for safe, realistic medication administration practice and minimize simulation day hiccups.
 
-{% include "../../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../../.gitbook/includes/source-attribution.md" %}

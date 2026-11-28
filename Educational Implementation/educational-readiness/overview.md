@@ -27,7 +27,7 @@ No matter where you are in the process, this section is here to help you build a
 
 Portions of this content are adapted from open-source resources created by the BSN program at the British Columbia Institute of Technology (BCIT) and collaborators, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
 
-{% include "../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../.gitbook/includes/source-attribution.md" %}
 
 {% columns %}
 {% column width="50%" %}

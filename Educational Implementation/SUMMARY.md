@@ -21,4 +21,4 @@
   * [Medication and Armband Set-Up for Scanning](simtech-support-guide/simulation-technologist-support-guide/medication-and-armband-set-up-for-scanning.md)
   * [Medication Administration Documentation](simtech-support-guide/simulation-technologist-support-guide/medication-administration-documentation.md)
   * [Simulation Maintenance & Integration](simtech-support-guide/simulation-technologist-support-guide/simulation-maintenance-and-integration.md)
-  * [Troubleshooting & FAQ](../Resources/frequently-asked-questions.md)
+  * [Troubleshooting & FAQ](simtech-support-guide/simulation-technologist-support-guide/frequently-asked-questions.md)

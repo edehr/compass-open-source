@@ -66,4 +66,4 @@ By using flexible integration models and planning tools, you can make EdEHR a se
 
 ***
 
-{% include "../../educational-implementation/.gitbook/includes/source-attribution.md" %}
+{% include "../.gitbook/includes/source-attribution.md" %}
