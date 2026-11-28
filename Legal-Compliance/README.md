@@ -2,7 +2,7 @@
 icon: brain
 ---
 
-# Legal & Compliance
+# Legal & Compliance Overview
 
 This section covers legal and compliance matters that apply directly to EdEHR Compass. For platform-level matters (licensing, terms of service, privacy policy, trademarks), refer to [edehr.org](https://edehr.org).
 
@@ -28,7 +28,7 @@ EdEHR Compass content is published under the **Creative Commons Attribution-Shar
 
 For online use, link back to EdEHR Compass where possible. Third-party content referenced or linked from Compass pages remains under its original license.
 
-See [Contributors](CONTRIBUTORS.md) for the list of contributors.
+See [Contributors](contributors.md) for the list of contributors.
 
 ## Privacy
 

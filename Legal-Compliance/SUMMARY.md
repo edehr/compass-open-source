@@ -1,7 +1,7 @@
 # Table of contents
 
 * [Legal & Compliance Overview](README.md)
-* [Contributors](CONTRIBUTORS.md)
+* [Contributors](contributors.md)
 
 ## Privacy
 

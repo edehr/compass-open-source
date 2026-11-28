@@ -29,6 +29,6 @@ This documentation site is hosted on GitBook, which incorporates accessibility s
 
 ## Feedback
 
-If you encounter an accessibility barrier while using EdEHR or this documentation, we want to hear about it. Please reach out through the channels listed on the [Community](../../Community/README.md) page, or contact EdEHR Technologies directly.
+If you encounter an accessibility barrier while using EdEHR or this documentation, we want to hear about it. Please reach out through the channels listed on the [Community](https://github.com/edehr/compass-edehr/blob/main/Community/README.md) page, or contact EdEHR Technologies directly.
 
 Your feedback helps us continue to improve the experience for all users.
