@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # FAQ & Troubleshooting
 
 Questions about the EdEHR platform -- access, privacy, features, and support. For questions about EdEHR Compass (this knowledge base), see the [EdEHR Compass FAQ](https://edehr.gitbook.io/edehr-compass/resources/compass-faq). For questions about EdEHR Technologies -- pricing, contracts, company background, AI policy, and product roadmap -- visit [edehr.org/faq/](https://edehr.org/faq/).

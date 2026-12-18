@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Student's Getting Started
 
 Welcome to EdEHR! This guide will walk you through how to access the system, navigate the interface, and complete your activities.

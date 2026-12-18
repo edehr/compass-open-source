@@ -1,4 +1,5 @@
 ---
+hidden: true
 icon: triangle-exclamation
 ---
 

@@ -1,8 +1,18 @@
 # Table of contents
 
-* [👋 Welcome to User Guides](README.md)
+* [👋 Using EdEHR: the basics](README.md)
+* [How EdEHR is organized](how-edehr-is-organized.md)
+* [1. A course designer builds the case](1-a-course-designer-builds-the-case.md)
+* [2. An instructor sets it up and runs it](2-an-instructor-sets-it-up-and-runs-it.md)
+* [3. A student charts](3-a-student-charts.md)
+* [4. The instructor reviews and gives feedback](4-the-instructor-reviews-and-gives-feedback.md)
+* [Connecting EdEHR to your LMS](connecting-edehr-to-your-lms.md)
 
 ## Student Guides
+
+```yaml
+hidden: true
+```
 
 * [Student's Getting Started](student-guides/students-getting-started.md)
 * [Navigating the EdEHR Interface](student-guides/navigating-the-edehr-interface/README.md)
@@ -26,6 +36,10 @@
 
 ## Instructor Guides
 
+```yaml
+hidden: true
+```
+
 * [Accessing Instructor Functions](instructor-guides/accessing-instructor-functions.md)
 * [Getting Started as an Instructor](instructor-guides/getting-started-as-an-instructor.md)
 * [Navigating the Instructor Workspace](instructor-guides/instructor-dashboard/README.md)
@@ -48,6 +62,10 @@
 * [Best Practices for Instructors](instructor-guides/best-practices-for-instructors.md)
 
 ## Course Designer
+
+```yaml
+hidden: true
+```
 
 * [Course Designer Guide](course-designer/course-designer-guide.md)
 * [Getting Started as a course designer](course-designer/getting-started-as-a-course-designer.md)
@@ -84,13 +102,25 @@
 
 ## FAQ & Troubleshooting
 
+```yaml
+hidden: true
+```
+
 * [FAQ & Troubleshooting](faq-and-troubleshooting/frequently-asked-questions.md)
 
 ## Demonstration Mode
 
+```yaml
+hidden: true
+```
+
 * [Demonstration Mode](demonstration-mode/demonstration-mode.md)
 
 ## LMS Admin
+
+```yaml
+hidden: true
+```
 
 * [Setting Up EdEHR in Your LMS](lms-admin/setting-up-edehr-in-your-lms/README.md)
   * [Moodle](lms-admin/setting-up-edehr-in-your-lms/moodle.md)

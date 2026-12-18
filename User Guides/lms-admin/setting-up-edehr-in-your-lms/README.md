@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Setting Up EdEHR in Your LMS
 
 ## Setting Up EdEHR in Your LMS (Admin Guide)

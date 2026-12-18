@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # Navigating the EdEHR Interface
 
 <figure><img src="../../.gitbook/assets/Student EHR interface2.png" alt=""><figcaption></figcaption></figure>

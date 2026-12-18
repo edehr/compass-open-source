@@ -3,6 +3,7 @@ description: >-
   This guide provides step-by-step instructions for course designers using the
   EdEHR system. It focuses specifically on how to navigate and use the software
   for creating and managing learning content.
+hidden: true
 ---
 
 # Course Designer Guide
@@ -11,7 +12,7 @@ description: >-
 
 Course designers in the EdEHR system are responsible for creating and managing educational content, including case studies and learning objects.
 
-They develop assignments using simulated Electronic Health Records (EHR) or simulated Lab Information System (LIS) and connect these to their curriculum through their Learning Management System (LMS).&#x20;
+They develop assignments using simulated Electronic Health Records (EHR) or simulated Lab Information System (LIS) and connect these to their curriculum through their Learning Management System (LMS).
 
 This guide assumes you have access to an EdEHR instance and basic familiarity with your institution’s LMS. For assistance, support@edehr.org.
 
@@ -31,8 +32,8 @@ Before you begin creating content in EdEHR, ensure that:
 
 Understanding the relationship between different content elements is crucial:
 
-* **Activities**: Created in your LMS and links to a EdEHR Activity.  This holds the class list and instructor feedback.  The Activity can, optionally, enable and control SimTiming™
-* **Learning Objects**: A EdEHR Activity is connected to a Learning Object which provides the lesson plan, objectives and case study data and can be reused across courses or semesters.  The Learning Object also defines the [SimTiming™ stages](working-with-learning-objects/simtiming-stages.md).
+* **Activities**: Created in your LMS and links to a EdEHR Activity. This holds the class list and instructor feedback. The Activity can, optionally, enable and control SimTiming™
+* **Learning Objects**: A EdEHR Activity is connected to a Learning Object which provides the lesson plan, objectives and case study data and can be reused across courses or semesters. The Learning Object also defines the [SimTiming™ stages](working-with-learning-objects/simtiming-stages.md).
 * **Case Studies**: Contain the EHR/LIS simulation data for virtual patients.
 
 ***

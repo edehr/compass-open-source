@@ -2,6 +2,7 @@
 description: >-
   The Instructor Workspace is your central workspace in EdEHR for managing
   activities, monitoring student submissions, and entering evaluations.
+hidden: true
 icon: chalkboard-user
 ---
 

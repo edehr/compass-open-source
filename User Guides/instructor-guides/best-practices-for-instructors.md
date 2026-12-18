@@ -2,6 +2,7 @@
 description: >-
   This page is your quick reference for running smooth, effective courses in
   EdEHR. Get practical tips for prepping, teaching, and evaluating like a pro.
+hidden: true
 icon: rectangle-history-circle-plus
 ---
 
