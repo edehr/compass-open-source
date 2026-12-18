@@ -1,69 +1,44 @@
 ---
+description: Why Compass exists and who it is for.
 icon: bullseye-arrow
 ---
 
-# Purpose & Goals of this guide
+# Purpose & goals of this guide
 
-## **Welcome to EdEHR Compass**
+EdEHR Compass is an open guide that supports post-secondary institutions through the whole life of an educational EHR: deciding, planning, teaching, running it and keeping it going. It draws on BCIT's experience so that other institutions can learn from it, and it is written for any Canadian post-secondary institution, not only those in British Columbia.
 
-EdEHR Compass is a comprehensive open-source resource designed to support post-secondary institutions throughout the entire lifecycle of EdEHR adoption. This guide serves as your centralized, user-friendly platform offering in-depth guidance, interactive tutorials, field-tested best practices, and downloadable resources to empower your institution to effectively consider, implement, deploy, and manage EdEHR within healthcare education programs.
-
-***
-
-### **Why EdEHR Compass Exists**
-
-Electronic Health Records (EHR) have become prevalent in healthcare settings across British Columbia, Canada, and globally. Healthcare students and recent graduates must develop practical knowledge of these systems to ensure patient safety and meet employment requirements. However, many institutions face significant challenges when implementing educational EHR systems like EdEHR:
-
-* Lack of structured implementation resources
-* Limited guidance on curriculum integration
-* Technical deployment uncertainties
-* Content development challenges
-* Governance and sustainability questions
-
-EdEHR Compass addresses these barriers by providing a comprehensive blueprint for successful EdEHR adoption based on years of real-world implementation experience from pioneers across multiple British Columbia post-secondary institutions.
+Compass was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution. The [Compass governance team](https://edehr.gitbook.io/edehr-compass/planning-and-governance/governance/edehr-compass-governance) looks after it.
 
 ***
 
-### **Key Goals of EdEHR Compass**
+## Why Compass exists
 
-This guide aims to:
+Health care runs on electronic health records, and graduates need to be able to use them safely from their first placement. Institutions that try to bring an educational EHR into their programs tend to meet the same obstacles:
 
-1. **Streamline EdEHR Adoption**: Provide clear pathways for institutions to efficiently integrate EdEHR into healthcare education programs.
-2. **Standardize Implementation Approach**: Offer proven methodologies while allowing for customization to meet specific institutional needs.
-3. **Support Content Creation**: Provide resources for developing relevant, institution-specific content within EdEHR.
-4. **Foster Collaboration**: Encourage knowledge sharing and inter-institutional partnerships across the BC post-secondary sector.
-5. **Enhance Digital Health Education**: Help institutions prepare students for the modern healthcare environment by providing hands-on EHR experience.
+* few structured resources for planning and implementation;
+* little guidance on fitting EHR practice into the curriculum;
+* uncertainty about the technical set-up and who will run it;
+* the effort of writing realistic patient cases; and
+* open questions about ownership, governance and long-term support.
 
-***
-
-### **Who Should Use This Guide**
-
-EdEHR Compass is designed for:
-
-* Educational administrators and decision-makers considering EdEHR adoption
-* IT departments responsible for EdEHR implementation
-* Faculty members in healthcare-related programs integrating EdEHR into curriculum
-* Curriculum designers and educational technologists
-* Support staff involved in student services and technology assistance
+Compass brings together what BCIT and its partners learned about each of these, so that the next institution does not have to start from nothing.
 
 ***
 
-### **How to Use This Guide**
+## Goals
 
-EdEHR Compass provides guidance on all aspects of EdEHR implementation:
-
-* **Strategic Planning**: Licensing, commercialization potential, and sustainability planning
-* **Technical Implementation**: Interactive walk-throughs for setup, customization, and maintenance
-* **Resource Management**: Tools for financial planning, personnel needs analysis, and content creation
-* **Integration Support**: Strategies for curriculum integration and system compatibility
-* **Compliance and Ethics**: Frameworks for addressing legal, privacy, and ethical considerations
-* **Change Management**: Approaches for key partner engagement and institutional adoption
-* **Quality Assurance**: Methods for performance evaluation and continuous improvement
-
-Throughout this guide, you'll find practical tools, templates, and real-world examples from institutions that have successfully implemented EdEHR across British Columbia.
+1. **Make adoption easier.** Give institutions clear routes into EdEHR, whether they use the hosted service or run the open-source code.
+2. **Share approaches you can adapt.** Describe frameworks that have worked at BCIT, and say plainly where your institution may need to do things differently.
+3. **Support content creation.** Help faculty write good patient cases and lessons, and reuse them.
+4. **Encourage collaboration.** Make it easy for institutions to share cases, lessons and improvements.
+5. **Prepare students for digital health care.** Help programs give students real practice with an EHR before placement.
 
 ***
 
-### **Our Commitment**
+## Who this guide is for
 
-EdEHR Compass is built on a decade of experience in developing and implementing EdEHR across multiple institutions. We are committed to sharing this expertise to help your institution navigate the complexities of educational EHR integration. By removing barriers to adoption, we aim to enhance the quality of healthcare education and graduate preparedness across the province.
+* Academic leaders and decision-makers considering an educational EHR
+* IT, LMS and privacy teams
+* Faculty in health programs
+* Course designers and educational technologists
+* Simulation technologists and support staff

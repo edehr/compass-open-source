@@ -17,56 +17,82 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
-# 👋 Welcome & Getting Started
+# 👋 Welcome to EdEHR Compass
 
-Welcome to EdEHR Compass, the all-in-one knowledge base and support hub for post-secondary institutions using EdEHR.&#x20;
+![EdEHR Compass at a glance: four areas. Decide and plan: is it right for us, readiness, budget and rollout. Teach and simulate: curriculum, orientation and the simulation lab. Run it: the open-source edition or the hosted edition. Community: how the guide is run and how to help improve it. Open and vendor-neutral, free to reuse and adapt under CC BY-SA 4.0.](.gitbook/assets/compass-at-a-glance.png)
 
-EdEHR Compass brings together practical guides, how-tos, and community-driven resources so you can master EdEHR and make the most of digital health education.&#x20;
+## Why an educational health record matters
 
-Whether you’re just getting started or looking to deepen your expertise, you’ll find clear pathways for every role and a place to connect and collaborate with peers across institutions.
+Health care now runs on electronic health records. Students who practice clinical documentation before their first placement arrive ready to chart safely, read a patient's record and use it to make decisions. An educational electronic health record (EHR) gives them that practice on simulated patients, with no risk to a real person's record.
 
-***
+EdEHR is an educational EHR that began as an open-source project funded through BCcampus, to give British Columbia's health students a safe place to practice clinical documentation. Today a range of post-secondary institutions use it to teach simulated clinical practice.
 
-### **For Students**
+## What Compass is
 
-Your journey into EdEHR begins in your school's Learning Management System (LMS). There are no separate accounts or logins to manage. To begin your first charting assignment, simply find the activity link in your course and click on it.
+EdEHR Compass is an open guide for any post-secondary institution that is considering, planning for or teaching with EdEHR. It covers how to decide, how to plan, how to teach and run simulations, and how to run the software itself, whichever way you get it:
 
-* **Your next step:** For a complete walkthrough of EdEHR's charting features, workspace navigation, and how to view feedback, go to the [**Student Quick Start Guide**.](https://app.gitbook.com/s/cHC5valsK2qsuRUKHH2u/student-guides)
+* the **hosted edition**, a managed service from EdEHR Technologies ([edehr.org](https://edehr.org)), or
+* the **open-source edition**, the public EdEHR code that any institution can run ([github.com/edehr/edehr](https://github.com/edehr/edehr)).
 
-***
-
-### **For Instructors**
-
-You can start building and managing your EdEHR activities in minutes. The main workflow involves creating an "External Tool" link in your LMS course, which then connects to EdEHR content.&#x20;
-
-From there, you can manage class lists, track progress, and evaluate student work.
-
-* **Your next step:** To learn how to create your first activity, connect to a case study, and manage your course, proceed to the [**Instructor Quick Start Guide**.](https://app.gitbook.com/s/cHC5valsK2qsuRUKHH2u/instructor-guides)
+Compass was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution. It draws on the experience of institutions teaching with EdEHR so that others can learn from it. It is published under a Creative Commons licence ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), so you can reuse and adapt it.
 
 ***
 
-### **For Course Designers**
+## Start here
 
-If your role involves creating new, reusable learning content, your starting point is the Course Designer Guides. This is where you can build rich, detailed patient scenarios from the ground up.
-
-* **Your next step:** To explore the tools for building and customizing content, please see our complete guide on [**Course Designer Guide**](https://app.gitbook.com/s/cHC5valsK2qsuRUKHH2u/course-designer)
-
-***
-
-### For Simulation Technologists / Educational Implementation
-
-If you support hands-on learning or simulation environments, this section is for you. Here you’ll find resources on configuring EdEHR for your labs, integrating with simulation equipment, and best practices for running live or virtual scenarios.
-
-* **Your next step:** For guidance on setup, troubleshooting, and maximizing EdEHR in simulation settings, see the [**Simulation Technologist & Implementation Guide**.](https://app.gitbook.com/o/QGScpOxwAqjwttV41sws/s/KTwDHXk4FzFWHXSJ6PFq/)
+| If you are...                                   | Start with                                                                                                                                                                                          |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Deciding whether EdEHR fits your institution    | [About EdEHR & EdEHR Compass](introduction/about-edehr-and-edehr-compass.md), then [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)                          |
+| Planning a rollout                              | [Adoption readiness](next-steps/adoption-readiness.md) and the [Implementation guide](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/edehr-implementation-guide) |
+| Teaching with EdEHR or running a simulation lab | [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation)                                                                                                     |
+| New to using EdEHR day to day                   | [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                                                                                                                                   |
+| Comparing the hosted and open-source editions   | [Two editions](introduction/about-edehr-and-edehr-compass.md#two-editions)                                                                                                                          |
+| Thinking of running the open-source code        | [The EdEHR repository on GitHub](https://github.com/edehr/edehr)                                                                                                                                    |
 
 ***
 
-### Key Terms Primer
+## By role
 
-As you explore the guides, you will encounter a few core terms. Here’s a quick overview of what they mean:
+### Students
 
-* **Activity:** This is the assignment or task you create in your LMS that links students to the EdEHR system. It's the bridge between the two platforms.
-* **Case Study:** This is the patient record itself. It contains all the charting information, medical history, lab results, and orders that a student will interact with.
-* **Learning Object:** A reusable package that bundles a Case Study together with specific instructions, learning objectives, and settings for an assignment.
+You reach EdEHR through a link in your school's learning management system (LMS). There is no separate account or login. Your instructor will tell you which activity to open.
+
+* **Next step:** [Student's Getting Started](https://edehr.gitbook.io/edehr-compass/user-guides/student-guides/students-getting-started)
+
+### Instructors
+
+Your course has an EdEHR activity in the LMS that opens a simulated patient chart for each student. You review what each student charted and give feedback.
+
+* **Next step:** [Getting Started as an Instructor](https://edehr.gitbook.io/edehr-compass/user-guides/instructor-guides/getting-started-as-an-instructor)
+
+### Course designers
+
+You build the patient cases and the lesson plans that sit on top of them, and reuse them term after term.
+
+* **Next step:** [Getting Started as a Course Designer](https://edehr.gitbook.io/edehr-compass/user-guides/course-designer/getting-started-as-a-course-designer)
+
+### Simulation technologists
+
+You prepare workstations, scanners, armbands and medication labels so that simulations run smoothly.
+
+* **Next step:** [Simulation Technologist Support Guide](https://edehr.gitbook.io/edehr-compass/educational-implementation/simtech-support-guide/simulation-technologist-support-guide)
+
+### Leaders, IT and privacy teams
+
+You decide whether to adopt, and how it meets your privacy, security and accessibility requirements.
+
+* **Next step:** [Adoption readiness](next-steps/adoption-readiness.md) and [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)
+
+***
+
+## Key terms
+
+* **Activity:** the assignment you create in your LMS that links students to EdEHR. It is the bridge between the two systems.
+* **Learning Object:** the lesson plan inside EdEHR. It holds the student instructions and faculty notes and links to a Case Study.
+* **Case Study:** the simulated patient record itself, with history, orders, medications and results.
+
+The [Glossary](glossary.md) has more.

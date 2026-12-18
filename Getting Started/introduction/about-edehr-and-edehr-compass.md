@@ -1,86 +1,73 @@
 ---
+description: What EdEHR is, the two ways to get it, and what this guide covers.
 icon: circle-location-arrow
 ---
 
 # About EdEHR & EdEHR Compass
 
-Curious about what makes EdEHR unique, why EHR training matters, or how EdEHR Compass can help your team?&#x20;
-
-This page gives you a quick overview of the EdEHR platform, its open-source roots, the philosophy behind its design, and what you can expect from the EdEHR Compass knowledge hub.
-
-Here’s what you’ll find below:
-
-* [Why EHR training is essential for today’s health learners](about-edehr-and-edehr-compass.md#why-ehr-training-matters)
-* [What sets EdEHR apart from other educational EHRs](about-edehr-and-edehr-compass.md#what-is-edehr)
-* [How EdEHR Compass supports your entire adoption journey, from strategy to curriculum to IT](about-edehr-and-edehr-compass.md#edehr-compass)
-* [A comparison of EdEHR with commercial solutions](about-edehr-and-edehr-compass.md#why-choose-edehr-over-commercial-academic-ehrs)
-* [Key project milestones and next steps for different user groups](about-edehr-and-edehr-compass.md#project-milestones-quick-view)
-
-Use the links in each section to jump to what matters most for your role or interest.
+This page explains three things that are easy to blur together: the EdEHR software, the two editions you can get it in, and EdEHR Compass, the guide you are reading.
 
 ***
 
-### Why EHR Training Matters
+## Why EHR practice matters for health students
 
-Modern healthcare now runs on electronic health records (EHRs). Graduates who can navigate, chart, and reason with EHR data:
+Clinical documentation now happens in electronic health records (EHRs). Graduates who can find information in a record, chart accurately and use what they read to make decisions:
 
-* **Protect patient safety** through accurate, privacy‑compliant documentation.
-* **Add immediate value** on clinical placements instead of learning basic clicks on site.
-* **Meet employer expectations**—EHR proficiency is often a hiring requirement.
+* **protect patient safety** through accurate, privacy-aware documentation;
+* **spend placement time on care**, not on learning where to click; and
+* **meet employer expectations**, since EHR use is part of everyday practice in every clinical setting.
 
-Without a classroom EHR, students still learn ​paper charting—a skill they will never use professionally—and lose precious clinical time relearning on a live system.
-
-***
-
-### What EdEHR?
-
-EdEHR is an open‑source, Canadian‑built educational EHR designed _for learning first_.
-
-| Core Feature                    | Detail                                                                                                        |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Purpose‑built for education** | Cases, workflows, and analytics focus on learning outcomes, not billing.                                      |
-| **Interprofessional**           | Supports nursing, med‑lab, allied health, and more—ideal for team‑based scenarios.                            |
-| **Highly customizable**         | Instructors can tailor forms, cases, and vocabularies to local curricula.                                     |
-| **Open source**                 | Code lives on GitHub; institutions avoid vendor lock‑in.                                                      |
-| **SaaS delivery**               | Hosted by EdEHR Technologies Inc. and integrates with existing LMS logins. |
+An educational EHR lets students practice all of this on simulated patients, as often as they need, with no risk to a real person's record.
 
 ***
 
-### EdEHR Compass
+## What EdEHR is
 
-**EdEHR Compass** is the open‑source knowledge hub that walks post‑secondary institutions (PSIs) through the entire adoption journey:
+EdEHR is an educational EHR: a simulated health record built for teaching, not for real patient care. It was first built in British Columbia as an open-source project funded through BCcampus. A range of post-secondary institutions use it to teach simulated clinical practice.
 
-<table><thead><tr><th width="301">Stage</th><th>What Compass Provides</th></tr></thead><tbody><tr><td><strong>Strategic planning</strong></td><td>Licensing guidance, sustainability templates, commercialization insights.</td></tr><tr><td><strong>Technical setup</strong></td><td>Interactive install &#x26; configuration tutorials.</td></tr><tr><td><strong>Curriculum integration</strong></td><td>Playbooks, sample cases, and faculty workshops.</td></tr><tr><td><strong>Resource &#x26; change management</strong></td><td>Budget worksheets, staffing guides, partner‑engagement checklists.</td></tr><tr><td><strong>Compliance &#x26; quality</strong></td><td>Privacy frameworks, evaluation rubrics, continuous‑improvement loops.</td></tr></tbody></table>
+What it does, in both editions:
 
-Primary users: academic decision‑makers, IT teams, faculty, curriculum designers, and support staff.
-
-***
-
-### Why Choose EdEHR Over Commercial Academic EHRs?
-
-<table data-header-hidden><thead><tr><th width="249"></th><th></th><th></th></tr></thead><tbody><tr><td>Feature</td><td><strong>EdEHR</strong></td><td>Typical Vendor Solutions (Cerner Academic, SimChart, etc.)</td></tr><tr><td>Open source</td><td>✅</td><td>❌</td></tr><tr><td>Canadian‑based hosting &#x26; data residency</td><td>✅</td><td>❌ / varies</td></tr><tr><td>Built for interprofessional education</td><td>✅</td><td>Some</td></tr><tr><td>Instructor‑level customization</td><td>✅</td><td>Limited / fee‑based</td></tr><tr><td>Pricing transparency</td><td>Per‑seat SaaS + optional dev funding</td><td>Licensing + addon costs</td></tr><tr><td>Ownership of custom cases</td><td>Institution owns</td><td>Often vendor‑owned</td></tr></tbody></table>
-
-For more information explore [EdEHR vs other EHR Systems ](../overview/edehr-vs-other-ehr-systems.md)
+| What                      | In practice                                                                                                                                 |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Opens from your LMS       | Students and instructors launch EdEHR from an activity in the learning management system. There is no separate login.                       |
+| Simulated patient records | Each student gets their own copy of a patient chart to read and document in.                                                                |
+| Lessons on top of cases   | Course designers write the lesson (a Learning Object) and the patient record (a Case Study) separately, so one case can serve many lessons. |
+| Instructor review         | Instructors open each student's chart, review what was documented and leave feedback.                                                       |
+| More than nursing         | The software includes nursing documentation and a laboratory information system (LIS) used in medical laboratory science teaching.          |
 
 ***
 
-### Project History & Milestones
+## Two editions
 
-* **2014–2017**  BCIT faculty create open‑textbook _Health Case Studies_ ➜ concept for an open EHR.
-* **2018–2019**  BCcampus grant funds pilot‑ready prototype + sustainability plan.
-* **2021**  Statement of Work with BCIT Med Lab Science; external hosting chosen (MemSharp → EdEHR.org).
-* **2022**  First pilot replaces Slide Review Project; blood‑analysis forms + 10 case studies launch.
-* **2023–2024**  Hematology expansion (Med Lab) and full nursing (BSN) pilot; platform optimized for patient‑care workflows.
-* **2025**  Goal: all BC clinical sites using EHR; EdEHR used across School of Health Sciences umbrella programs.
+You can get EdEHR in two ways.
 
+|                  | **Hosted edition**                                | **Open-source edition**                                  |
+| ---------------- | ------------------------------------------------- | -------------------------------------------------------- |
+| What it is       | A managed service run by EdEHR Technologies       | The public EdEHR code, free to download and run          |
+| Who runs it      | EdEHR Technologies hosts, updates and supports it | Your institution (or someone you hire)                   |
+| Version          | The provider's current version                    | Latest public release V2.4.23 (October 2024)             |
+| Licence          | The provider's service agreement                  | GNU Affero General Public License v3 (AGPL-3.0)          |
+| Where to find it | [edehr.org](https://edehr.org)                    | [github.com/edehr/edehr](https://github.com/edehr/edehr) |
 
+In late 2024, the hosted edition was split off from the open-source code, and it has features that are not in the public code.
 
 ***
 
-#### Next Steps
+## What EdEHR Compass is
 
-* **Administrators:** Visit the [_Strategic Planning_](https://app.gitbook.com/s/41AMDU2Cfs4vJrw5CsGA/strategic-planning) track in EdEHR Compass.
-* **Faculty & Designers:** Explore [_Educational Integration_](https://app.gitbook.com/o/QGScpOxwAqjwttV41sws/s/KTwDHXk4FzFWHXSJ6PFq/) playbooks and sample cases.
-* **IT Teams:** Follow the _Technical Setup_ walk‑through for a sandbox deployment.
+EdEHR Compass is an open guide for post-secondary institutions that are considering, planning for or teaching with EdEHR. It was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution, and it is published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) so anyone can reuse and adapt it.
 
-> Need help? Contact support@edehr.org or join the EdEHR Slack community.
+| Section                                                                                         | What it gives you                                                                                                      |
+| ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)         | Readiness assessment, an implementation guide and timeline, budgeting, and how Compass is governed                     |
+| [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation) | Pedagogical frameworks, curriculum integration, assessment, orientation, and the Simulation Technologist Support Guide |
+| [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                               | Guides for students, instructors and course designers, and connecting EdEHR to your LMS                                |
+| [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)               | Privacy, FOIPPA, licensing and accessibility                                                                           |
+| [Community](https://edehr.gitbook.io/edehr-compass/community)                                   | How to get involved and contribute                                                                                     |
+
+***
+
+## Where to go next
+
+* **Deciding:** [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)
+* **Looking up a term:** [Glossary](../glossary.md)
