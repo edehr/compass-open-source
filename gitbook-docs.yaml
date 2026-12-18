@@ -100,3 +100,16 @@ site:
           default: true
           content:
             directory: ./Community
+    - type: section
+      key: section-9
+      title: Running EdEHR
+      path: running-edehr
+      icon: server
+      children:
+        - type: space
+          key: space-9
+          title: Running EdEHR
+          path: running-edehr
+          default: true
+          content:
+            directory: ./running-edehr
