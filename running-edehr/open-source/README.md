@@ -55,7 +55,7 @@ The record screens are generated from a spreadsheet that defines each form. The 
 
 ## The open-source and hosted editions
 
-In late 2024, a hosted edition was split off from the open-source code as a separate, managed service from EdEHR Technologies. It includes features that are not part of the public code. For what the hosted edition offers, see [Hosted EdEHR](../hosted-edehr.md).
+In May 2024, a hosted edition was split off from the open-source code as a separate, managed service from EdEHR Technologies. It includes features that are not part of the public code. For what the hosted edition offers, see [Hosted EdEHR](../hosted-edehr.md).
 
 ***
 

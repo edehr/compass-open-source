@@ -14,7 +14,7 @@ The public EdEHR repository's latest release is V2.4.23 (October 2024). Compass 
 
 * **Report a problem** as an issue on [github.com/edehr/edehr](https://github.com/edehr/edehr/issues). Say which release you are running and how to reproduce the problem.
 * **Share a fix or feature** as a pull request against the same repository, or publish it in your own public fork and open an issue that links to it, so other institutions can find it.
-* **Accessibility findings:** the Compass team is working to log the 2025 audit findings that apply to the public code as issues in the repository; see [Accessibility](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility).
+* **Accessibility findings:** the 2025 audit findings that apply to the public code have been logged as issues in the repository ([issue 1191](https://github.com/edehr/edehr/issues/1191)); see [Accessibility](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility).
 * **Share teaching material** (cases, lessons, orientation resources) through Compass: see [Get involved with Compass](https://edehr.gitbook.io/edehr-compass/community/get-involved-with-compass).
 
 If you change the code and offer it to students over a network, the AGPL requires you to make your changed source available anyway, so sharing it publicly costs little extra. See [Using & extending](using-and-extending.md).
