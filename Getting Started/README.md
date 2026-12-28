@@ -44,14 +44,14 @@ Compass was developed through British Columbia's Shared Educational Resources an
 
 ## Start here
 
-| If you are...                                   | Start with                                                                                                                                                                                          |
-| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Deciding whether EdEHR fits your institution    | [About EdEHR & EdEHR Compass](introduction/about-edehr-and-edehr-compass.md), then [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)                          |
-| Planning a rollout                              | [Adoption readiness](next-steps/adoption-readiness.md) and the [Implementation guide](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/edehr-implementation-guide) |
-| Teaching with EdEHR or running a simulation lab | [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation)                                                                                                     |
-| New to using EdEHR day to day                   | [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                                                                                                                                   |
-| Comparing the hosted and open-source editions   | [Two editions](introduction/about-edehr-and-edehr-compass.md#two-editions)                                                                                                                          |
-| Thinking of running the open-source code        | [The EdEHR repository on GitHub](https://github.com/edehr/edehr)                                                                                                                                    |
+| If you are...                                   | Start with                                                                                                                                                                                            |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Deciding whether EdEHR fits your institution    | [About EdEHR & EdEHR Compass](introduction/about-edehr-and-edehr-compass.md), then [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)                            |
+| Planning a rollout                              | [Adoption readiness](/broken/pages/ExVWLnK8Sa02LUBFjzVw) and the [Implementation guide](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/edehr-implementation-guide) |
+| Teaching with EdEHR or running a simulation lab | [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation)                                                                                                       |
+| New to using EdEHR day to day                   | [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                                                                                                                                     |
+| Comparing the hosted and open-source editions   | [Two editions](introduction/about-edehr-and-edehr-compass.md#two-editions)                                                                                                                            |
+| Thinking of running the open-source code        | [The EdEHR repository on GitHub](https://github.com/edehr/edehr)                                                                                                                                      |
 
 ***
 
@@ -85,7 +85,7 @@ You prepare workstations, scanners, armbands and medication labels so that simul
 
 You decide whether to adopt, and how it meets your privacy, security and accessibility requirements.
 
-* **Next step:** [Adoption readiness](next-steps/adoption-readiness.md) and [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)
+* **Next step:** [Adoption readiness](/broken/pages/ExVWLnK8Sa02LUBFjzVw) and [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)
 
 ***
 
