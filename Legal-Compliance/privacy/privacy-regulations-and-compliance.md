@@ -1,107 +1,106 @@
 ---
+description: >-
+  Privacy law and Privacy Impact Assessments for EdEHR, with B.C.'s FOIPPA as
+  the example.
 icon: fingerprint
 ---
 
-# Privacy Regulations & Compliance
+# Privacy regulations & compliance (FOIPPA)
 
-### Guidance for Institutions
+## Guidance for institutions
 
-When adopting EdEHR, institutions are responsible for completing their own privacy compliance process under the legislation that applies to them. In British Columbia, that is the **Freedom of Information and Protection of Privacy Act (FOIPPA)**. Institutions in other provinces or countries should consult their applicable privacy legislation and their own privacy officer.
+When adopting EdEHR, each institution is responsible for its own privacy compliance under the legislation that applies to it. In British Columbia, that is the **Freedom of Information and Protection of Privacy Act (FOIPPA)**. Institutions in other provinces or countries should follow their own privacy legislation and their own privacy office.
 
-This page uses FOIPPA as the primary reference because most early EdEHR adopters are BC public post-secondary institutions, but the underlying considerations -- what data is collected, how it flows, where it is stored, and what risks exist -- apply broadly regardless of jurisdiction.
+This page uses FOIPPA as the example because many EdEHR users are B.C. public post-secondary institutions. The questions it raises (what data is collected, how it flows, where it is stored and what the risks are) apply wherever you are.
 
-The information here is provided to help institutions understand what to expect and prepare for. It is not a substitute for your institution's own privacy review process.
+{% hint style="warning" %}
+**This page is general information, not legal advice.** Your institution's privacy office decides what your legislation requires, which provisions apply and what your assessment must contain.
+{% endhint %}
 
-#### Why a Privacy Impact Assessment (PIA)?
+### Why a Privacy Impact Assessment (PIA)?
 
-A PIA is required under Section 69(5.3) of FOIPPA. It ensures:
+B.C. public bodies are generally expected to complete a PIA before adopting a system that handles personal information. Your privacy office will confirm what is needed for EdEHR and how much of the assessment applies. A PIA helps with:
 
-* Compliance with privacy law.
-* Transparency around data collection and use.
-* Risk mitigation strategies are in place.
-* Institutional privacy officers and the Office of the Information and Privacy Commissioner (OIPC) are consulted when needed.
-
-Even if no personal information is collected, PSI must still complete **Part 1 of the PIA** to confirm and document that assessment.
-
-
-
-### What Data Is Collected?
-
-EdEHR collects minimal personal data necessary for its function:
-
-* **Student**: Name, LMS role, LMS user ID, submitted assignments.
-* **Instructor**: Name, LMS role, LMS user ID, comments on student work.
-
-No email addresses, dates of birth, or other personally identifiable information (PII) are stored.
+* meeting your privacy obligations;
+* being clear about what data is collected and why;
+* putting risk controls in place; and
+* involving your privacy office, and the Office of the Information and Privacy Commissioner (OIPC) where needed.
 
 ***
 
-### Data Storage & Transmission
+## What data is collected?
 
-* **Storage Location**: Toronto, Canada (DigitalOcean servers).
-* **In Transit**: All communications are encrypted via HTTPS (SHA-256 with RSA).
-* **At Rest**: All data is encrypted on the server.
+EdEHR is designed to work with a small amount of personal information. Check what your LMS's LTI settings send, since some LMSs can be set to send more. Typically:
 
-***
+* **Students:** name, LMS role, LMS user ID and submitted work.
+* **Instructors:** name, LMS role, LMS user ID and comments on student work.
 
-### Security Measures
-
-* **Access Control**: Only accessible through institutional LMS integration (no separate EdEHR login).
-* **Admin Access**: Limited to one or two vetted individuals via SSH using SSL keys—no password-based access.
-* **Firewalls**: Dual firewall protection (DigitalOcean + Debian OS).
-* **Infrastructure Transparency**: EdEHR is an open-source platform. Code is publicly available via GitHub.
-
-> 🔗 [EdEHR GitHub Repository](https://github.com/edehr/edehr)
+**Hosted edition:** see the provider's [privacy policy](https://edehr.org/privacy) for what it stores. **Open-source edition:** confirm what your LMS sends and what your server keeps.
 
 ***
 
-### Key FOIPPA Justifications for Data Collection
+## Data storage, transmission and security
 
-* **Section 26(c)** – Collection authorized when necessary for operational programs.
-* **Section 33.2(a)** – Permits use by instructors for assessment and feedback.
+Each edition handles this differently, and your institution is responsible for what it chooses to use.
 
-***
+**Hosted edition.** The provider runs the servers and sets its own storage, encryption and security practices. For how it addresses these, see its [privacy policy](https://edehr.org/privacy). Your privacy office will ask the provider for anything else your PIA needs.
 
-### Data Lifecycle & Retention
+**Open-source edition.** Storage location, encryption, access control and firewalls are whatever your institution puts in place. Document them in your PIA. The public code is on [GitHub](https://github.com/edehr/edehr) for your security team to review. See [Running the open-source edition](https://edehr.gitbook.io/edehr-compass/running-edehr/open-source/running-the-open-source-edition).
 
-* Student assignments may be deleted after a course ends at the institution’s discretion.
-* Schools are expected to download and retain records as they see fit.
-* EdEHR updates user data from the LMS on each interaction—ensuring accuracy.
+### Keeping data in Canada
 
-***
+If you run the open-source edition and want student data to stay in Canada, choose a hosting provider with Canadian data centres. Options to look into include:
 
-### ❗ Risk Mitigation Summary
+* **DigitalOcean** (Toronto)
+* **Amazon Web Services** (Canada regions)
+* **Microsoft Azure** (Canada Central and Canada East)
+* **Google Cloud** (Montréal and Toronto)
+* **OVHcloud** (Canadian data centres)
 
-<table><thead><tr><th width="177.01171875">Risk</th><th width="297.140625">Mitigation</th><th width="138.5625">Likelihood</th><th>Impact</th></tr></thead><tbody><tr><td>Data breach</td><td>Minimal data collected, encrypted in transit and at rest</td><td>Low</td><td>Low</td></tr><tr><td>Server compromise</td><td>Dual firewall + restricted SSH access</td><td>Low</td><td>Low</td></tr><tr><td>Unauthorized admin access</td><td>LMS authentication + unique, non-stored high-entropy passwords</td><td>Low</td><td>Medium</td></tr></tbody></table>
-
-***
-
-### Student Privacy Notice (Sample)
-
-Students must be informed upon enrolment in LMS-integrated courses using EdEHR:
-
-* Data is stored in Canada and only minimally collected.
-* EdEHR is a third-party learning tool and not managed by the institution’s servers.
-* No direct contact from EdEHR.
-* The tool supports the development of nursing informatics competencies.
+Compass does not recommend one over another. Check each provider's current regions and terms, and confirm the choice with your privacy office. Your institution's own data centre is also an option.
 
 ***
 
-### Common or Integrated Programs & Data-Linking
+## Questions for your privacy office
 
-EdEHR **does not qualify** as a “common or integrated program” or a “data-linking initiative” under FOIPPA because:
+Your privacy office will work through questions like these. Compass does not answer them for you:
 
-* It doesn’t involve new purposes for existing data.
-* It is not shared across multiple public bodies.
-* It is institutionally contained.
+* Under which authority does the institution collect and use this information?
+* Does the planned use, including instructor review of student work, fit the purpose it was collected for?
+* Do any special categories under your legislation apply, such as programs shared with other public bodies or data-linking?
+* What notice should students receive, and when?
 
 ***
 
-### Next Steps for New PSIs
+## Data lifecycle & retention
 
-1. Review and understand FOIPPA compliance expectations.
-2. Complete Part 1 (and others if personal info is involved) of the PIA form.
-3. Confirm with your institutional privacy officer whether full or partial PIA is required.
-4. Use the sample collection notice for all student-facing communications.
-5. Refer to your LMS admin for internal data security policies.
-6. For changes to EdEHR usage or integration, initiate a **PIA Update**.
+* Decide how long student work is kept after a course ends, and who deletes it.
+* Decide whether any records need to be downloaded and kept, following your institution's records policy.
+* EdEHR refreshes user details from the LMS each time someone opens it.
+
+***
+
+## Risk mitigation summary
+
+Describe the controls that apply to your edition. For the hosted edition, base this on the provider's documentation. For the open-source edition, describe your own controls. Typical risks to cover are a data breach, a server compromise and unauthorized administrative access.
+
+***
+
+## Student privacy notice
+
+Your privacy office will decide what students need to be told. Points institutions often include:
+
+* what information is collected, and where it is stored (say where, for your edition);
+* that EdEHR is a learning tool reached through the LMS (for the hosted edition, that it is a third-party service; for the open-source edition, who runs it);
+* that EdEHR will not contact students directly; and
+* why the tool is used in the course.
+
+***
+
+## Next steps for institutions
+
+1. Contact your privacy office early, before you commit to an edition.
+2. Ask what assessment is required and complete it with them.
+3. Agree the student notice with your privacy office.
+4. Check your LMS's data and security settings with your LMS administrator.
+5. Revisit the assessment if the way you use or connect EdEHR changes.

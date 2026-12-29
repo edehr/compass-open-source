@@ -1,88 +1,92 @@
+---
+description: >-
+  The 2025 WCAG 2.2 AA audit of EdEHR, what it found, and where each edition
+  stands.
+---
+
 # Accessibility
 
-## Our Commitment to Accessible Design
+## Why it matters
 
-Ensuring equitable access for all users, including those with disabilities, is a core priority for the EdEHR project. As a platform used by health sciences learners across British Columbia, EdEHR has a responsibility to be usable by everyone.
+Health programs teach students with a wide range of abilities, and the tools they use must work for all of them. An educational EHR is used for long periods, under time pressure, often with scanners and keyboards rather than a mouse, so accessibility gaps affect learning directly.
 
-## Two Layers of Accessibility
+## Compass and EdEHR are different
 
-Like privacy, accessibility in the EdEHR ecosystem operates at two levels:
+* **EdEHR Compass** is published on GitBook, whose platform includes standard accessibility features. Compass's own commitment is in the [Accessibility statement](accessibility-statement.md).
+* **EdEHR** itself was audited in 2025, as described below. Where each edition stands today differs.
 
-### EdEHR Compass (This Knowledge Base)
+***
 
-EdEHR Compass is hosted on GitBook and GitHub, both of which incorporate accessibility standards into their core infrastructure. As a result, Compass benefits from built-in accessibility features provided by these established platforms.
+## The 2025 accessibility audit
 
-### The EdEHR Platform
+|                       |                                                                                                                                                                                                                                     |
+| --------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Standard**          | WCAG 2.2 Level AA                                                                                                                                                                                                                   |
+| **Auditors**          | Untapped Accessibility and Easy Surf                                                                                                                                                                                                |
+| **Results delivered** | September 2025                                                                                                                                                                                                                      |
+| **What was tested**   | 21 views of the hosted edition's demonstration site, including demographics, allergies, history, assessments, vital signs, lab requisitions and medication administration                                                           |
+| **Methods**           | Automated testing (such as axe DevTools and Lighthouse), manual testing (keyboard-only use, NVDA and VoiceOver screen readers, colour contrast, zoom to 200% and 400%) and guided testing (such as ANDI and Accessibility Insights) |
 
-The EdEHR platform itself — the simulated EHR environment used by students and instructors — underwent a comprehensive, independent accessibility audit as part of the SERT-funded project.
+### What it found
 
-## The Accessibility Audit
+**76 findings**: 65 WCAG issues and 11 expert observations.
 
-The project commissioned a professional accessibility audit targeting **WCAG 2.2 Level AA** conformance, the internationally recognized standard for web accessibility. This was a significant investment — the kind of specialized work that is typically beyond the reach of small open-source projects.
+| Severity | Findings |
+| -------- | -------- |
+| Critical | 17       |
+| Serious  | 24       |
+| Moderate | 21       |
+| Minor    | 14       |
 
-### How the Audit Was Conducted
+The main areas were navigation menus, missing labels on interactive elements, form field associations, heading structure and keyboard navigation. The auditors also noted strengths, including a consistent visual hierarchy and good behaviour on mobile screens.
 
-Two accessibility consulting firms — **Untapped Accessibility** and **Easy Surf** — collaborated on the audit, bringing complementary expertise and diverse perspectives. The audit covered **21 unique views** across the EdEHR Demo platform, including pages for Demographics, Allergies, History, Assessments, Vital Signs, Lab Requisitions, Medical Admin Records, and Discharge Summary.
+The audit produced three documents: an audit report, a findings spreadsheet mapping each finding to WCAG success criteria, impact and recommended fix, and developer guidelines for ongoing work.
 
-The methodology combined three approaches:
+***
 
-* **Automated testing** using tools like axe DevTools, Chrome Lighthouse, and Accessibility Cloud
-* **Manual testing** including keyboard-only navigation, screen reader testing with NVDA and VoiceOver, colour contrast analysis, and zoom testing at 200% and 400%
-* **Guided testing** using ANDI and Microsoft's Web Accessibility Insights
+## Where each edition stands
 
-### What the Audit Found
+The audit was completed on the hosted edition in partnership with its core developer, EdEHR Technologies. For the hosted edition today, see the provider's [accessibility statement](https://edehr.org/accessibility).
 
-The audit identified **76 total findings**, including 65 WCAG-specific issues and 11 expert observations. These broke down as:
+The audited views were then checked against the open-source code (the last public release, October 2024, commit e1948ed) on a running build in December 2026:
 
-* 17 Critical findings
-* 24 Serious findings
-* 21 Moderate findings
-* 14 Minor findings
+* **63 of the 76 findings are present** in the open-source edition, including **14 of the 17 critical findings**.
+* 6 findings did not reproduce.
+* 7 findings concern features that are not in the open-source code.
 
-Key areas for improvement included navigation menu accessibility, missing labels on interactive elements, form element associations, heading structure, and keyboard navigation patterns.
+These findings have been logged as a single detailed issue in the project's public repository on GitHub ([issue 1191](https://github.com/edehr/edehr/issues/1191), with the findings grouped into 12 sections), so that any institution running or improving the open-source edition can work through them. The repository is at [github.com/edehr/edehr](https://github.com/edehr/edehr).
 
-The auditors also identified strengths, including consistent visual hierarchy and robust mobile responsiveness.
+**If you run the open-source edition,** plan to fix the critical findings before students rely on it, and tell students and disability services about any gaps that remain.
 
-### Remediation
+***
 
-The EdEHR development team addressed all 76 identified issues, following the priority order recommended by the auditors. Key fixes included:
+## Keeping it accessible
 
-* Restructuring navigation menus with proper ARIA markup and keyboard accessibility
-* Adding accessible labels to all interactive elements
-* Implementing proper heading hierarchy across all pages
-* Improving form element associations in both read and edit modes
-* Enhancing focus indicators and keyboard navigation patterns
+Accessibility is not a one-time task. The audit recommended an **Accessibility Working Group** with three roles:
 
-All fixes were verified against the original findings and recommended solutions.
+* an **executive sponsor**, who allocates resources;
+* a **technical lead**, who oversees fixes; and
+* an **accessibility manager**, who tracks progress.
 
-## Ongoing Accessibility Strategy
+If your institution runs the open-source edition, alone or with other institutions, this group is yours to set up.
 
-Accessibility is not a one-time activity. The audit recommended establishing an **Accessibility Working Group** with three roles:
+The longer-term practices it recommended apply to either edition:
 
-* **Executive Sponsor** to allocate resources
-* **Technical Lead** to oversee implementation
-* **Accessibility Manager** to track progress
+* build the developer guidelines into everyday development;
+* track accessibility issues in one place;
+* measure and report progress regularly;
+* publish an accessibility statement; and
+* re-audit after significant updates.
 
-The long-term strategy includes:
+## What to ask, whichever edition you choose
 
-* Incorporating accessibility developer guidelines into the development workflow
-* Using a single tracking system for accessibility issues
-* Measuring and reporting on progress at a regular cadence
-* Publishing a publicly available Accessibility Statement
-* Establishing a re-audit cadence, particularly after significant platform updates
+* When was the version we will use last tested against WCAG 2.2 AA, and by whom?
+* How are accessibility issues reported, prioritised and fixed?
+* How will we tell students about any known gaps?
 
-## Deliverables
+## Key takeaways
 
-The accessibility work produced three key documents:
-
-* **Audit Report**: An executive summary of findings and recommendations
-* **Audit Findings Spreadsheet**: Detailed technical documentation of all 76 findings with WCAG success criteria mapping, impact levels, affected disability groups, and recommended solutions
-* **Developer Guidelines**: A comprehensive reference document to support ongoing accessibility maintenance
-
-## Key Takeaways
-
-* EdEHR has been audited against **WCAG 2.2 Level AA**, the recognized international standard.
-* **All 76 identified issues** have been remediated.
-* The audit was conducted by **two independent accessibility firms** using automated, manual, and guided testing methods.
-* **Ongoing accessibility** is supported through developer guidelines and a planned working group structure.
-* This level of accessibility investment was made possible through **SERT funding** and represents a significant contribution to the broader open-source educational technology ecosystem.
+* EdEHR was audited against **WCAG 2.2 Level AA** in 2025: **76 findings**, 17 of them critical.
+* The audit was completed on the hosted edition in partnership with EdEHR Technologies.
+* **63** of the findings, including 14 criticals, apply to the open-source code, and they have been logged as an issue on GitHub ([issue 1191](https://github.com/edehr/edehr/issues/1191)).
+* Accessibility needs an owner, whoever runs the software.

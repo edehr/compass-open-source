@@ -1,37 +1,57 @@
-# Intellectual Property & Licensing
+---
+description: How the EdEHR software, your teaching content and Compass are licensed.
+---
 
-## Understanding the Licensing Landscape
+# Intellectual property & licensing
 
-EdEHR involves two types of intellectual property, each with its own licensing considerations. Understanding the distinction helps institutions feel confident about what they are adopting and how they can use the materials in this documentation.
+EdEHR involves three kinds of intellectual property: the software, the teaching content institutions create with it, and the Compass guide. Each is licensed differently. This page gives a general overview.
 
-### The EdEHR Platform
+***
 
-EdEHR Technologies Inc. is the sole copyright holder of the EdEHR platform. There are two editions:
+## The software
 
-* **Open-source edition**: The platform source code is publicly available on GitHub under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. Anyone can view, use, and modify the code. If someone modifies the code and makes it available to others (including over a network), those modifications must also be shared under the same license. This edition is now frozen at v2.4.12.
-* **Extended edition**: EdEHR Technologies separately develops and delivers the platform as a managed software-as-a-service (SaaS). That production environment is a proprietary commercial offering and is distinct from the public open-source codebase. The public AGPL-3.0 source is not the live commercial platform.
+| What                                                               | Licence                                                                                               |
+| ------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| The public EdEHR code (the open-source edition)                    | GNU Affero General Public License v3 (AGPL-3.0)                                                       |
+| The original BCcampus-funded work (September 2018 to January 2020) | Also available under the MIT licence, on the repository's `master-bccampus` branch                    |
+| The hosted edition                                                 | A separate service with its own terms: see the provider's [terms of service](https://edehr.org/terms) |
 
-Because EdEHR Technologies owns 100% of the copyright, the AGPL-3.0 copyleft binds third parties — not EdEHR Technologies itself. This is what allows the company to develop and host the extended edition without copyleft obligations on it.
+The repository's licence files are the authority. The repository also includes an additional permission about plugins; get legal advice before relying on it.
 
-A separate MIT-licensed branch (`master-bccampus`) reflects the original prototype work from the BCcampus-managed project (September 2018 – January 2020).
+***
 
-EdEHR Technologies owns the EdEHR platform, including its source code, architecture, and all associated intellectual property. Full platform licensing details, terms of service, and trademark information are published at [edehr.org](https://edehr.org).
+## If you run, change or contribute to the open-source edition
 
-### EdEHR Compass Content
+In general terms, the AGPL lets anyone use, change and share the code, and asks that changed versions offered to users over a network are shared on the same terms. The licence covers the software, not the cases, lessons and student work you create with it.
 
-The documentation and guides in EdEHR Compass are licensed under **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**, housed in a dedicated repository within the EdEHR Technologies GitHub organization.
+Before you change the code or contribute changes back, talk to your institution's legal or intellectual property office about:
 
-CC BY-SA 4.0 was chosen for Compass content because it is the standard license for open documentation and educational materials. It provides copyleft protection (anyone who adapts and redistributes the content must share those changes under the same terms) while using legal language designed for text and media rather than software. See the [Legal & Compliance Overview](../README.md) for the full license terms and attribution line.
+* who owns code your staff write;
+* what the licence asks of you if you run a changed version for students; and
+* what it means to contribute your changes to the public repository.
 
-## What This Means for Institutions
+***
 
-* **You can freely access and use** all EdEHR Compass content to support your evaluation, adoption, and implementation of EdEHR.
-* **You can adapt** Compass content for your own institutional materials, provided you attribute the source and share adaptations under the same CC BY-SA 4.0 terms.
-* **You cannot create a closed or proprietary version** of Compass content without sharing your modifications openly.
-* **Platform IP, terms of service, and trademarks** are documented at [edehr.org](https://edehr.org).
+## EdEHR Compass content
 
-## Key Takeaways
+Compass is licensed under **Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)**. Its source is in the public repository [github.com/edehr/compass-open-source](https://github.com/edehr/compass-open-source), which is synced with this site.
 
-* **The platform** has two editions: an open-source AGPL-3.0 edition (public, now frozen) and a proprietary extended SaaS edition. These are distinct offerings.
-* **Compass content** is licensed under CC BY-SA 4.0, a recognized open license for documentation and educational materials.
-* **EdEHR Technologies** owns the platform and manages both editions.
+CC BY-SA 4.0 was chosen because it is a standard licence for open documentation and educational materials, written for text and media rather than software. Anyone may share and adapt Compass, including commercially, as long as they credit it and share their adaptations under the same licence. See the [Legal & Compliance overview](../) for the attribution line.
+
+**For institutions, this means:**
+
+* You can use all Compass content to support evaluating, adopting and teaching with EdEHR.
+* You can adapt it for your own materials, with attribution, under CC BY-SA 4.0.
+* You cannot make a closed version of Compass content.
+
+***
+
+## Key takeaways
+
+* **The open-source edition** is licensed under AGPL-3.0, with the original BCcampus work also under MIT.
+* **The hosted edition** has its own terms: see [edehr.org/terms](https://edehr.org/terms).
+* **Your teaching content** is not covered by the software licence.
+* **Compass** is CC BY-SA 4.0.
+* **Before changing or contributing code,** get advice from your institution.
+
+This page is general information, not legal advice.

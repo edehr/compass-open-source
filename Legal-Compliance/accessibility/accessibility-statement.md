@@ -1,34 +1,36 @@
-# Accessibility Statement
+---
+description: >-
+  Compass's own accessibility commitment, and where to find the statements for
+  EdEHR itself.
+---
 
-EdEHR is committed to providing an inclusive and accessible experience for all users, including those with disabilities.
+# Accessibility statement
 
-## Our Standard
+This statement covers **EdEHR Compass**, this guide. For EdEHR itself, see the end of this page.
 
-The EdEHR platform has been evaluated against **WCAG 2.2 Level AA**, the internationally recognized Web Content Accessibility Guidelines. This standard covers a wide range of recommendations for making web content more accessible to people with visual, auditory, physical, speech, cognitive, language, learning, and neurological disabilities.
+## Our commitment
 
-## What We've Done
+The Compass governance team wants Compass to be usable by everyone, including people with disabilities. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA for the content we write.
 
-In 2025–2026, EdEHR underwent a comprehensive, independent accessibility audit conducted by two professional accessibility consulting firms — Untapped Accessibility and Easy Surf. The audit covered 21 unique views across the platform using a combination of automated, manual, and guided testing methods, including screen reader testing, keyboard-only navigation, colour contrast analysis, and zoom testing.
+## What we aim for
 
-The audit identified 76 findings. All identified issues have been remediated by the EdEHR development team, with each fix verified against the original findings and recommended solutions.
+* **Structure:** one main heading per page, with headings in order, so screen reader users can navigate by heading.
+* **Links:** link text that says where the link goes.
+* **Images:** text alternatives for images, and no essential information shown only in an image or only in colour.
+* **Tables:** header rows on tables.
+* **Platform:** Compass is published on GitBook, which provides keyboard navigation, search and responsive layouts.
 
-For more detail on the audit process and outcomes, see the [Accessibility](accessibility.md) page in this section.
+## Known limitations
 
-## Ongoing Commitment
-
-Accessibility is not a one-time effort. Our approach to maintaining and improving accessibility includes:
-
-* **Developer guidelines** that integrate accessibility best practices into the ongoing development workflow
-* **A tracking system** for identifying and resolving accessibility issues as they arise
-* **Regular progress reviews** as part of our governance and development cadence
-* **Plans for periodic re-audits**, particularly after significant platform updates
-
-## EdEHR Compass
-
-This documentation site is hosted on GitBook, which incorporates accessibility standards into its core infrastructure. As a result, EdEHR Compass benefits from built-in accessibility features provided by the hosting platform.
+* Some screenshots and photos may not yet have full text descriptions.
+* Some attached documents may not meet every guideline.
+* We do not control GitBook's own interface. Problems with it may need to be raised with GitBook.
 
 ## Feedback
 
-If you encounter an accessibility barrier while using EdEHR or this documentation, we want to hear about it. Please reach out through the channels listed on the [Community](https://edehr.gitbook.io/edehr-compass/community) page, or contact EdEHR Technologies directly.
+If you meet a barrier in Compass, please tell us, and we will try to help. Contact the Compass governance team through [Get involved with Compass](https://edehr.gitbook.io/edehr-compass/community/get-involved-with-compass).
 
-Your feedback helps us continue to improve the experience for all users.
+## EdEHR itself
+
+* **Hosted edition:** see the provider's accessibility statement at [edehr.org/accessibility](https://edehr.org/accessibility).
+* **Open-source edition:** see [Accessibility](accessibility.md) for the 2025 audit findings that apply to the public code.
