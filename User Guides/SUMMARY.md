@@ -55,9 +55,7 @@ hidden: true
   * [Understanding Learning Objects](instructor-guides/instructor-dashboard/understanding-learning-objects.md)
   * [Understanding Case Studies](instructor-guides/instructor-dashboard/understanding-case-studies.md)
   * [SimTiming™](instructor-guides/instructor-dashboard/simtiming.md)
-* [Orientation Assets](instructor-guides/orientation-assets/README.md)
-  * [Faculty Orientation](instructor-guides/orientation-assets/faculty-orientation.md)
-  * [Student Orientation](instructor-guides/orientation-assets/student-orientation.md)
+* [Orientation Assets](instructor-guides/orientation-assets.md)
 * [Troubleshooting Common Issues](instructor-guides/troubleshooting-common-issues.md)
 * [Best Practices for Instructors](instructor-guides/best-practices-for-instructors.md)
 
