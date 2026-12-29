@@ -4,7 +4,7 @@
 
 This guide explores practical models and strategies for integrating EdEHR into your curriculum. Whether you’re just starting out or looking to deepen your program’s use of digital health simulation, you’ll find examples, templates, and planning considerations to support a smooth rollout.
 
-> **Note:** The examples and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach — your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
+> **Note:** The examples and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach. Your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
 
 ***
 
@@ -66,4 +66,23 @@ By using flexible integration models and planning tools, you can make EdEHR a se
 
 ***
 
-{% include "../.gitbook/includes/source-attribution.md" %}
+{% hint style="warning" %}
+#### Source attribution
+
+Portions of this content are adapted from open resources created by the BSN program at the British Columbia Institute of Technology (BCIT) and collaborators, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+***
+
+#### Original documents:
+
+* **Aligning EdEHR and EHR Rollout Template**\
+  Author: BSN Program, BCIT
+* **Curriculum Readiness: Sample Lesson Plan**\
+  Author: BSN Program, BCIT
+* **Levels of Integration and Educational Readiness**\
+  Author: BSN Program, BCIT
+* **EdEHR Planning and Timeline**\
+  Author: BSN Program, BCIT
+
+This page may include adaptations and summaries for clarity and context. For full details and original language, see the [source documents](overview.md#source-attribution).
+{% endhint %}

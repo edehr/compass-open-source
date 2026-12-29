@@ -2,13 +2,13 @@
 icon: rectangle-history-circle-user
 ---
 
-# Role overview & Responsibilites
+# Role overview & responsibilities
 
 Use this as a flexible framework to clarify who does what when working with EdEHR. Roles and responsibilities may shift depending on your team’s size and structure, but these are the key functions to cover:
 
 ***
 
-### Subject Matter Expert (SME)
+## Subject Matter Expert (SME)
 
 * Supports teams in developing case studies that fit platform capabilities
 * Maintains standardized resources such as drug libraries and QR codes
@@ -16,7 +16,7 @@ Use this as a flexible framework to clarify who does what when working with EdEH
 
 ***
 
-### Experiential Learning Team (ELT)
+## Experiential Learning Team (ELT)
 
 * Collaborates with SMEs and faculty to build and review case content
 * Ensures accuracy, consistency, and alignment with learning objectives
@@ -25,7 +25,7 @@ Use this as a flexible framework to clarify who does what when working with EdEH
 
 ***
 
-### Technical Team (Tech)
+## Technical Team (Tech)
 
 * Sets up and maintains simulation equipment and workstations
 * Troubleshoots hardware and connectivity issues
@@ -34,7 +34,7 @@ Use this as a flexible framework to clarify who does what when working with EdEH
 
 ***
 
-### General Tips
+## General Tips
 
 * Assign clear points of contact for each area
 * Keep communication open between teams to catch issues early

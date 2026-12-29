@@ -1,47 +1,43 @@
-# 👋 Educational Implementation
+---
+description: Teaching with an educational EHR and running EdEHR in a simulation lab.
+---
 
-Welcome to the Educational Implementation hub for EdEHR Compass. This is your starting point for all things related to putting EdEHR into practice, whether you’re setting up simulation labs, ensuring accessibility, or planning for educational readiness.
+# 👋 Teaching & Simulation
 
-Explore the three core areas below to find guides, templates, and best practices tailored to your needs:
+This section is for faculty, course designers and simulation teams putting EdEHR into practice. Most of it applies to any educational EHR, and all of it applies to both the hosted and open-source editions of EdEHR.
 
-### **Simulation Technologist Support Guide**
+## Educational readiness
 
-Your go-to resource for setting up, running, and troubleshooting EdEHR simulations. Find tips on equipment, workflow, troubleshooting, and everything you need for a smooth simulation experience.
+Preparing your curriculum, faculty and students: frameworks, integration models, assessment and real examples.
 
-You will find:
+* [Overview](educational-readiness/overview.md)
+* [Pedagogical frameworks](educational-readiness/pedagogical-frameworks.md)
+* [Curriculum integration models](educational-readiness/curriculum-integration-models.md)
+* [Assessment strategies](educational-readiness/assessment-strategies.md)
+* [Implementation case studies](educational-readiness/implementation-case-studies.md)
+* [Readiness planning tools](educational-readiness/readiness-planning-tools.md)
+
+## Orientation
+
+Introducing EdEHR to faculty and students, with BCIT's materials as examples.
+
+* [Faculty orientation](faculty-orientation.md)
+* [Student orientation](student-orientation.md)
+
+## Simulation Technologist Support Guide
+
+Setting up and running EdEHR simulations: workstations, scanners, armbands and medication labels.
 
 * [Simulation Technologist Support Guide](simtech-support-guide/simulation-technologist-support-guide/)
-* [Role Overview & Responsibilities ](simtech-support-guide/simulation-technologist-support-guide/role-overview-and-responsibilites.md)
-* [Medication Administration Documentation ](simtech-support-guide/simulation-technologist-support-guide/medication-administration-documentation.md)
-* [Medication and Armband Setup For Scanning](simtech-support-guide/simulation-technologist-support-guide/medication-and-armband-set-up-for-scanning.md)
-* [Workstation & Equipment Setups](simtech-support-guide/simulation-technologist-support-guide/workstation-equipment-and-setups/)
-* [Simulation Maintenance & Integration](simtech-support-guide/simulation-technologist-support-guide/simulation-maintenance-and-integration.md)
-* Troubleshooting & FAQ
+* [Role overview & responsibilities](simtech-support-guide/simulation-technologist-support-guide/role-overview-and-responsibilities.md)
+* [Workstation equipment & setups](simtech-support-guide/simulation-technologist-support-guide/workstation-equipment-and-setups/)
+* [Medication and armband set-up for scanning](simtech-support-guide/simulation-technologist-support-guide/medication-and-armband-set-up-for-scanning.md)
+* [Medication administration documentation](simtech-support-guide/simulation-technologist-support-guide/medication-administration-documentation.md)
+* [Troubleshooting & FAQ](simtech-support-guide/simulation-technologist-support-guide/frequently-asked-questions.md)
 
-***
+## Accessibility
 
-### **Accessibility**
+Making EdEHR and your learning environments usable by everyone:
 
-Learn how to make EdEHR and your learning environments more inclusive. This section covers accessibility features, best practices, and strategies to ensure all users can participate fully.
-
-You will find:&#x20;
-
-* [EdEHR Accessibility Information](/broken/pages/n9yBmyCcRhziM8guOXWn)
-* [EdEHR Compass Accessibility Information](/broken/pages/16CuHeuFZfUo8MtA3Kk9)
-
-***
-
-### **Educational Readiness**
-
-Get step-by-step guidance on preparing your curriculum, faculty, and students for EdEHR adoption. Dive into pedagogical frameworks, curriculum integration models, assessment strategies, and real-world case studies to support a successful rollout.
-
-You will find:
-
-* [Pedagogical Frameworks](educational-readiness/pedagogical-frameworks.md)
-* [Curriculum Integration Models](educational-readiness/curriculum-integration-models.md)
-* [Assessment Strategies](educational-readiness/assessment-strategies.md)
-* [Implementation Case Studies](educational-readiness/implementation-case-studies.md)
-* [Readiness Planning Tools](educational-readiness/readiness-planning-tools.md)
-
-No matter your role or starting point, these guides are here to help you make EdEHR a seamless and effective part of your educational program. Choose a section to get started!
-
+* [Accessibility](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility): the platform audit and what it found
+* [Accessibility statement](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/accessibility/accessibility-statement): Compass's own commitment

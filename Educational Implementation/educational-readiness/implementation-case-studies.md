@@ -1,12 +1,14 @@
-# Implementation Case Studies
+---
+description: Real examples and lessons from integrating EdEHR into BCIT's programs.
+---
 
-## Implementation Case Studies: Real-World Examples from EdEHR Integration
+# Implementation case studies
 
 This section highlights practical examples and lessons learned from integrating EdEHR into educational programs. These case studies draw from actual rollout experiences, planning templates, and feedback gathered during the early phases of EdEHR adoption.
 
 ***
 
-### Example 1: Progressive Integration Across Program Terms
+## Example 1: Progressive Integration Across Program Terms
 
 BSN at BCIT used a mapped rollout plan to introduce EdEHR in stages. Starting with Level 1 (data collection only) in early terms, they gradually advanced to Level 2 (data entry and medication administration) and Level 3 (full feedback and evaluation) in later terms. This scaffolded approach allowed faculty and students to build confidence while aligning with curriculum goals and clinical realities.
 
@@ -18,9 +20,9 @@ BSN at BCIT used a mapped rollout plan to introduce EdEHR in stages. Starting wi
 
 ***
 
-### Example 2: Curriculum and Faculty Readiness
+## Example 2: Curriculum and Faculty Readiness
 
-Institutions launching EdEHR found that intensive planning sessions and early faculty orientation were critical to success. Teams scheduled virtual and in-person meetings to review lesson plans, update cases, and ensure everyone was comfortable with the platform. Ongoing orientation and support for new faculty helped maintain momentum.
+At BCIT, programs launching EdEHR found that intensive planning sessions and early faculty orientation were critical to success. Teams scheduled virtual and in-person meetings to review lesson plans, update cases, and ensure everyone was comfortable with the platform. Ongoing orientation and support for new faculty helped maintain momentum.
 
 **Key takeaways:**
 
@@ -30,9 +32,9 @@ Institutions launching EdEHR found that intensive planning sessions and early fa
 
 ***
 
-### Example 3: Student Orientation and Feedback
+## Example 3: Student Orientation and Feedback
 
-Programs included EdEHR orientation in course hours, combining self-paced modules with in-class activities. Feedback was collected from students after their first use, and adjustments were made to improve both the technology and instructional approach. Open lab times and success activities also helped students get comfortable with EdEHR before they encountered it in simulation or clinical settings.
+BCIT programs included EdEHR orientation in course hours, combining self-paced material with in-class activities. Feedback was collected from students after their first use, and adjustments were made to improve both the technology and instructional approach. Open lab times and success activities also helped students get comfortable with EdEHR before they encountered it in simulation or clinical settings.
 
 **Key takeaways:**
 
@@ -42,7 +44,7 @@ Programs included EdEHR orientation in course hours, combining self-paced module
 
 ***
 
-### Lessons Learned
+## Lessons Learned
 
 * Hybrid EHR and paper environments require extra planning and coordination with placement coordinators
 * Faculty and student success improves with clear communication, orientation, and ongoing support
@@ -50,8 +52,27 @@ Programs included EdEHR orientation in course hours, combining self-paced module
 
 ***
 
-By sharing these real-world examples, we hope to provide practical insights and inspiration for your own EdEHR implementation journey. For planning tools and readiness checklists, see the Readiness Planning Tools section.
+By sharing these real-world examples, we hope to provide practical insights and inspiration for your own EdEHR implementation journey. For planning tools and readiness checklists, see [Readiness planning tools](readiness-planning-tools.md).
 
 ***
 
-{% include "../.gitbook/includes/source-attribution.md" %}
+{% hint style="warning" %}
+#### Source attribution
+
+Portions of this content are adapted from open resources created by the BSN program at the British Columbia Institute of Technology (BCIT) and collaborators, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+***
+
+#### Original documents:
+
+* **Aligning EdEHR and EHR Rollout Template**\
+  Author: BSN Program, BCIT
+* **Curriculum Readiness: Sample Lesson Plan**\
+  Author: BSN Program, BCIT
+* **Levels of Integration and Educational Readiness**\
+  Author: BSN Program, BCIT
+* **EdEHR Planning and Timeline**\
+  Author: BSN Program, BCIT
+
+This page may include adaptations and summaries for clarity and context. For full details and original language, see the [source documents](overview.md#source-attribution).
+{% endhint %}

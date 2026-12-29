@@ -4,18 +4,17 @@ icon: wrench
 
 # Simulation Technologist Support Guide
 
-Welcome to the Simulation Technologist Support & Educational Implementation guide. This section is your starting point for all things related to setting up, running, and troubleshooting EdEHR simulations. Whether you’re looking for equipment setup tips, role clarity, or troubleshooting advice, you’ll find direct links to key resources below.
+Welcome to the Simulation Technologist Support Guide. This section is your starting point for all things related to setting up, running, and troubleshooting EdEHR simulations. Whether you’re looking for equipment setup tips, role clarity, or troubleshooting advice, you’ll find direct links to key resources below.
 
 ***
 
-### Quick Links
+## Quick links
 
-* [Role Overview and Responsibilities](role-overview-and-responsibilites.md)
-* [Medication and Armband Set-Up for Scanning](medication-and-armband-set-up-for-scanning.md)
-* [Medication Administration Documentation](medication-administration-documentation.md)
-* [Workstation Equipment and Setups](workstation-equipment-and-setups/)
-* [Equipment Connectivity](workstation-equipment-and-setups/equipment-connectivity.md)
-* [Simulation Maintenance and Integration](simulation-maintenance-and-integration.md)
-* [Troubleshooting and FAQ](https://edehr.gitbook.io/edehr-compass/user-guides/faq-and-troubleshooting/frequently-asked-questions)
+* [Role overview & responsibilities](role-overview-and-responsibilities.md)
+* [Workstation equipment & setups](workstation-equipment-and-setups/)
+* [Equipment connectivity](workstation-equipment-and-setups/equipment-connectivity.md)
+* [Medication and armband set-up for scanning](medication-and-armband-set-up-for-scanning.md)
+* [Medication administration documentation](medication-administration-documentation.md)
+* [Troubleshooting & FAQ](frequently-asked-questions.md)
 
-Explore these pages to get the support you need for a smooth educational implementation experience.
+This guide covers general simulation-lab practice that applies to both editions of EdEHR. Where a step depends on a specific screen, it says so and points to the product documentation for your edition.

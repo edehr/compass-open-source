@@ -4,13 +4,13 @@
 
 This guide outlines practical strategies for assessing student learning and performance within EdEHR activities. By aligning assessment with your curriculum’s competencies and learning outcomes, you’ll ensure students are developing essential skills in digital documentation, clinical judgment, and informatics.
 
-> **Note:** The examples, templates, and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach — your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
+> **Note:** The examples, templates, and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach. Your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
 
 ***
 
 ### Why Assessment Strategies Matter
 
-Effective assessment doesn’t just measure what students know—it helps guide their growth, provides actionable feedback, and ensures your EdEHR integration supports both learning and regulatory standards.
+Effective assessment measures what students know, and it also helps guide their growth, provides actionable feedback, and ensures your EdEHR integration supports both learning and regulatory standards.
 
 ***
 
@@ -42,7 +42,7 @@ Develop or adapt rubrics that address:
 * Communication and professionalism
 * Adherence to safety protocols
 
-Feedback can be delivered directly within EdEHR, including rubric scores, inline comments, and file attachments. This supports transparency and helps students understand areas for improvement.
+Instructors can give written feedback on each student's work directly within EdEHR. Check which other feedback tools (for example rubric scores or attachments) your edition and LMS offer; your LMS gradebook can hold rubric scores. Clear feedback supports transparency and helps students understand areas for improvement.
 
 ***
 
@@ -75,4 +75,23 @@ By using well-designed assessment strategies, you’ll not only evaluate student
 
 ***
 
-{% include "../.gitbook/includes/source-attribution.md" %}
+{% hint style="warning" %}
+#### Source attribution
+
+Portions of this content are adapted from open resources created by the BSN program at the British Columbia Institute of Technology (BCIT) and collaborators, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+***
+
+#### Original documents:
+
+* **Aligning EdEHR and EHR Rollout Template**\
+  Author: BSN Program, BCIT
+* **Curriculum Readiness: Sample Lesson Plan**\
+  Author: BSN Program, BCIT
+* **Levels of Integration and Educational Readiness**\
+  Author: BSN Program, BCIT
+* **EdEHR Planning and Timeline**\
+  Author: BSN Program, BCIT
+
+This page may include adaptations and summaries for clarity and context. For full details and original language, see the [source documents](overview.md#source-attribution).
+{% endhint %}

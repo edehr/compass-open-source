@@ -4,7 +4,7 @@
 
 Welcome to the Pedagogical Frameworks guide for EdEHR implementation. This page outlines the core educational theories and models that inform how EdEHR is used to support learning in simulated and clinical environments. Understanding these frameworks will help you design, deliver, and evaluate EdEHR activities that truly enhance student learning.
 
-> **Note:** The examples and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach — your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
+> **Note:** The examples and lessons shared in this guide include real-world practices from the Bachelor of Science in Nursing (BSN) program at the British Columbia Institute of Technology (BCIT). These are provided as one institution's approach. Your program may adapt these strategies and tools to fit your own educational setting, discipline, and institutional requirements.
 
 ***
 
@@ -61,10 +61,29 @@ When designing EdEHR activities, consider:
 * What level of integration is appropriate for your learners?
 * How will you scaffold learning experiences to build skills over time?
 
-By grounding your EdEHR implementation in these pedagogical frameworks, you’re setting students up for success—not just in simulation, but in real-world clinical practice.
+By grounding your EdEHR implementation in these pedagogical frameworks, you’re setting students up for success in simulation and in real clinical practice.
 
 For more on curriculum integration, assessment strategies, and readiness planning, explore the related guides in this section.
 
 ***
 
-{% include "../.gitbook/includes/source-attribution.md" %}
+{% hint style="warning" %}
+#### Source attribution
+
+Portions of this content are adapted from open resources created by the BSN program at the British Columbia Institute of Technology (BCIT) and collaborators, licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+***
+
+#### Original documents:
+
+* **Aligning EdEHR and EHR Rollout Template**\
+  Author: BSN Program, BCIT
+* **Curriculum Readiness: Sample Lesson Plan**\
+  Author: BSN Program, BCIT
+* **Levels of Integration and Educational Readiness**\
+  Author: BSN Program, BCIT
+* **EdEHR Planning and Timeline**\
+  Author: BSN Program, BCIT
+
+This page may include adaptations and summaries for clarity and context. For full details and original language, see the [source documents](overview.md#source-attribution).
+{% endhint %}
