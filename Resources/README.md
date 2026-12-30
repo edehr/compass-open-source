@@ -8,7 +8,7 @@ This section provides supplementary resources to support your evaluation, adopti
 
 The EdEHR platform FAQ is in the User Guides. It answers common questions organized by topic — including access and setup, features, privacy and compliance, accessibility, adoption, and support.
 
-### [EdEHR Compass FAQ](compass-faq.md)
+### [EdEHR Compass FAQ](/broken/pages/BgqLh315cCAHvc9QlqGR)
 
 Questions about EdEHR Compass itself — what it is, licensing and contributions, accessibility, and governance.
 
