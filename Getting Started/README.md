@@ -23,7 +23,7 @@ layout:
 
 # 👋 Welcome to EdEHR Compass
 
-![EdEHR Compass at a glance: four areas. Decide and plan: is it right for us, readiness, budget and rollout. Teach and simulate: curriculum, orientation and the simulation lab. Run it: the open-source edition or the hosted edition. Community: how the guide is run and how to help improve it. Open and vendor-neutral, free to reuse and adapt under CC BY-SA 4.0.](.gitbook/assets/compass-at-a-glance.png)
+<figure><img src=".gitbook/assets/compass-at-a-glance.png" alt="EdEHR Compass at a glance: four areas. Decide and plan: is it right for us, readiness, budget and rollout. Teach and simulate: curriculum, orientation and the simulation lab. Run it: the open-source edition or the hosted edition. Community: how the guide is run and how to help improve it. Open and vendor-neutral, free to reuse and adapt under CC BY-SA 4.0."><figcaption></figcaption></figure>
 
 ## Why an educational health record matters
 
@@ -44,14 +44,14 @@ Compass was developed through British Columbia's Shared Educational Resources an
 
 ## Start here
 
-| If you are...                                   | Start with                                                                                                                                                                                            |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Deciding whether EdEHR fits your institution    | [About EdEHR & EdEHR Compass](introduction/about-edehr-and-edehr-compass.md), then [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)                            |
-| Planning a rollout                              | [Adoption readiness](/broken/pages/ExVWLnK8Sa02LUBFjzVw) and the [Implementation guide](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/edehr-implementation-guide) |
-| Teaching with EdEHR or running a simulation lab | [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation)                                                                                                       |
-| New to using EdEHR day to day                   | [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                                                                                                                                     |
-| Comparing the hosted and open-source editions   | [Two editions](introduction/about-edehr-and-edehr-compass.md#two-editions)                                                                                                                            |
-| Thinking of running the open-source code        | [The EdEHR repository on GitHub](https://github.com/edehr/edehr)                                                                                                                                      |
+| If you are...                                   | Start with                                                                                                                                                                                                                                           |
+| ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Deciding whether EdEHR fits your institution    | [About EdEHR & EdEHR Compass](introduction/about-edehr-and-edehr-compass.md), then [Evaluate & Plan](https://edehr.gitbook.io/edehr-compass/planning-and-governance)                                                                                 |
+| Planning a rollout                              | [Adoption readiness](https://edehr.gitbook.io/edehr-compass/planning-and-governance/adoption-readiness) and the [Implementation guide](https://edehr.gitbook.io/edehr-compass/planning-and-governance/strategic-planning/edehr-implementation-guide) |
+| Teaching with EdEHR or running a simulation lab | [Teaching & Simulation](https://edehr.gitbook.io/edehr-compass/educational-implementation)                                                                                                                                                           |
+| New to using EdEHR day to day                   | [Using EdEHR: the basics](https://edehr.gitbook.io/edehr-compass/user-guides)                                                                                                                                                                        |
+| Comparing the hosted and open-source editions   | [Running EdEHR](https://edehr.gitbook.io/edehr-compass/running-edehr)                                                                                                                                                                                |
+| Thinking of running the open-source code        | [Open-source EdEHR](https://edehr.gitbook.io/edehr-compass/running-edehr/open-source)                                                                                                                                                                |
 
 ***
 
@@ -61,19 +61,19 @@ Compass was developed through British Columbia's Shared Educational Resources an
 
 You reach EdEHR through a link in your school's learning management system (LMS). There is no separate account or login. Your instructor will tell you which activity to open.
 
-* **Next step:** [Student's Getting Started](https://edehr.gitbook.io/edehr-compass/user-guides/student-guides/students-getting-started)
+* **Next step:** [A student charts](https://edehr.gitbook.io/edehr-compass/user-guides/3-a-student-charts)
 
 ### Instructors
 
 Your course has an EdEHR activity in the LMS that opens a simulated patient chart for each student. You review what each student charted and give feedback.
 
-* **Next step:** [Getting Started as an Instructor](https://edehr.gitbook.io/edehr-compass/user-guides/instructor-guides/getting-started-as-an-instructor)
+* **Next step:** [An instructor sets it up and runs it](https://edehr.gitbook.io/edehr-compass/user-guides/2-an-instructor-sets-it-up-and-runs-it)
 
 ### Course designers
 
 You build the patient cases and the lesson plans that sit on top of them, and reuse them term after term.
 
-* **Next step:** [Getting Started as a Course Designer](https://edehr.gitbook.io/edehr-compass/user-guides/course-designer/getting-started-as-a-course-designer)
+* **Next step:** [A course designer builds the case](https://edehr.gitbook.io/edehr-compass/user-guides/1-a-course-designer-builds-the-case)
 
 ### Simulation technologists
 
@@ -85,7 +85,7 @@ You prepare workstations, scanners, armbands and medication labels so that simul
 
 You decide whether to adopt, and how it meets your privacy, security and accessibility requirements.
 
-* **Next step:** [Adoption readiness](/broken/pages/ExVWLnK8Sa02LUBFjzVw) and [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)
+* **Next step:** [Adoption readiness](https://edehr.gitbook.io/edehr-compass/planning-and-governance/adoption-readiness) and [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)
 
 ***
 
@@ -95,4 +95,4 @@ You decide whether to adopt, and how it meets your privacy, security and accessi
 * **Learning Object:** the lesson plan inside EdEHR. It holds the student instructions and faculty notes and links to a Case Study.
 * **Case Study:** the simulated patient record itself, with history, orders, medications and results.
 
-The [Glossary](glossary.md) has more.
+The [Glossary](https://edehr.gitbook.io/edehr-compass/glossary) has more.

@@ -7,13 +7,13 @@ icon: bullseye-arrow
 
 EdEHR Compass is an open guide that supports post-secondary institutions through the whole life of an educational EHR: deciding, planning, teaching, running it and keeping it going. It draws on BCIT's experience so that other institutions can learn from it, and it is written for any Canadian post-secondary institution, not only those in British Columbia.
 
-Compass was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution. The [Compass governance team](https://edehr.gitbook.io/edehr-compass/planning-and-governance/governance/edehr-compass-governance) looks after it.
+Compass was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution. The [Compass governance team](https://edehr.gitbook.io/edehr-compass/community/compass-governance) looks after it.
 
 ***
 
 ## Why Compass exists
 
-Health care runs on electronic health records, and graduates need to be able to use them safely from their first placement. Institutions that try to bring an educational EHR into their programs tend to meet the same obstacles:
+Health care runs on electronic health records, and students need to be able to use them safely from their first placement. Institutions that try to bring an educational EHR into their programs tend to meet the same obstacles:
 
 * few structured resources for planning and implementation;
 * little guidance on fitting EHR practice into the curriculum;

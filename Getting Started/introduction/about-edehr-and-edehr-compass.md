@@ -35,21 +35,23 @@ What it does, in both editions:
 | Instructor review         | Instructors open each student's chart, review what was documented and leave feedback.                                                       |
 | More than nursing         | The software includes nursing documentation and a laboratory information system (LIS) used in medical laboratory science teaching.          |
 
+[How EdEHR is organized](https://edehr.gitbook.io/edehr-compass/user-guides/how-edehr-is-organized) explains the parts in more detail.
+
 ***
 
 ## Two editions
 
-You can get EdEHR in two ways.
+You can get EdEHR in two ways. Compass names them the same way on every page.
 
-|                  | **Hosted edition**                                | **Open-source edition**                                  |
-| ---------------- | ------------------------------------------------- | -------------------------------------------------------- |
-| What it is       | A managed service run by EdEHR Technologies       | The public EdEHR code, free to download and run          |
-| Who runs it      | EdEHR Technologies hosts, updates and supports it | Your institution (or someone you hire)                   |
-| Version          | The provider's current version                    | Latest public release V2.4.23 (October 2024)             |
-| Licence          | The provider's service agreement                  | GNU Affero General Public License v3 (AGPL-3.0)          |
-| Where to find it | [edehr.org](https://edehr.org)                    | [github.com/edehr/edehr](https://github.com/edehr/edehr) |
+|                | **Hosted edition**                                                                | **Open-source edition**                                                               |
+| -------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| What it is     | A managed service run by EdEHR Technologies                                       | The public EdEHR code, free to download and run                                       |
+| Who runs it    | EdEHR Technologies hosts, updates and supports it                                 | Your institution (or someone you hire)                                                |
+| Version        | The provider's current version                                                    | Latest public release V2.4.23 (October 2024)                                          |
+| Licence        | The provider's service agreement                                                  | GNU Affero General Public License v3 (AGPL-3.0)                                       |
+| Where to start | [Hosted EdEHR](https://edehr.gitbook.io/edehr-compass/running-edehr/hosted-edehr) | [Open-source EdEHR](https://edehr.gitbook.io/edehr-compass/running-edehr/open-source) |
 
-In late 2024, the hosted edition was split off from the open-source code, and it has features that are not in the public code.
+In May 2024, the hosted edition was split off from the open-source code, and it has features that are not in the public code. [What the open-source edition is](https://edehr.gitbook.io/edehr-compass/running-edehr/open-source) sets out the differences.
 
 ***
 
@@ -57,17 +59,18 @@ In late 2024, the hosted edition was split off from the open-source code, and it
 
 EdEHR Compass is an open guide for post-secondary institutions that are considering, planning for or teaching with EdEHR. It was developed through British Columbia's Shared Educational Resources and Technology (SERT) Initiative, with BCIT as the lead institution, and it is published under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) so anyone can reuse and adapt it.
 
-| Section                                                                                         | What it gives you                                                                                                      |
-| ----------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)         | Readiness assessment, an implementation guide and timeline, budgeting, and how Compass is governed                     |
-| [Educational Implementation](https://edehr.gitbook.io/edehr-compass/educational-implementation) | Pedagogical frameworks, curriculum integration, assessment, orientation, and the Simulation Technologist Support Guide |
-| [User Guides](https://edehr.gitbook.io/edehr-compass/user-guides)                               | Guides for students, instructors and course designers, and connecting EdEHR to your LMS                                |
-| [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)               | Privacy, FOIPPA, licensing and accessibility                                                                           |
-| [Community](https://edehr.gitbook.io/edehr-compass/community)                                   | How to get involved and contribute                                                                                     |
+| Section                                                                                    | What it gives you                                                                                                              |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| [Evaluate & Plan](https://edehr.gitbook.io/edehr-compass/planning-and-governance)          | Why an educational EHR helps, adoption readiness, readiness assessment, an implementation guide and timeline, and budgeting    |
+| [Teaching & Simulation](https://edehr.gitbook.io/edehr-compass/educational-implementation) | Pedagogical frameworks, curriculum integration, assessment, orientation, and the Simulation Technologist Support Guide         |
+| [Using EdEHR: the basics](https://edehr.gitbook.io/edehr-compass/user-guides)              | One simulation followed from start to finish, plus case writing and LMS connection                                             |
+| [Running EdEHR](https://edehr.gitbook.io/edehr-compass/running-edehr)                      | The two editions side by side, the hosted service, and what the open-source code includes, how to run it and how to contribute |
+| [Legal & Compliance](https://edehr.gitbook.io/edehr-compass/legal-and-compliance)          | Privacy, FOIPPA, licensing and accessibility                                                                                   |
+| [Community](https://edehr.gitbook.io/edehr-compass/community)                              | How Compass is run, how to contribute, and the Compass FAQ                                                                     |
 
 ***
 
 ## Where to go next
 
-* **Deciding:** [Planning & Governance](https://edehr.gitbook.io/edehr-compass/planning-and-governance)
-* **Looking up a term:** [Glossary](../glossary.md)
+* **Deciding:** [Evaluate & Plan](https://edehr.gitbook.io/edehr-compass/planning-and-governance)
+* **Questions about Compass itself:** [Compass FAQ](https://edehr.gitbook.io/edehr-compass/community/compass-faq)

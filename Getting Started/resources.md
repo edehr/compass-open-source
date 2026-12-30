@@ -18,6 +18,7 @@ Useful documents, standards and links gathered in one place. Each section of Com
 | Curriculum readiness: sample lesson plan (BSN Program, BCIT)        | [Readiness planning tools](https://edehr.gitbook.io/edehr-compass/educational-implementation/educational-readiness/readiness-planning-tools)        |
 | EdEHR planning and timeline (BSN Program, BCIT)                     | [Readiness planning tools](https://edehr.gitbook.io/edehr-compass/educational-implementation/educational-readiness/readiness-planning-tools)        |
 | Sample student privacy notice                                       | [Privacy regulations & compliance (FOIPPA)](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/privacy/privacy-regulations-and-compliance) |
+| Operator checklist for the open-source edition                      | [Running the open-source edition](https://edehr.gitbook.io/edehr-compass/running-edehr/open-source/running-the-open-source-edition)                 |
 
 ## Frameworks and standards
 
@@ -36,4 +37,4 @@ Useful documents, standards and links gathered in one place. Each section of Com
 ## Compass
 
 * Source files: [github.com/edehr/compass-open-source](https://github.com/edehr/compass-open-source)
-* [Glossary](glossary.md)
+* [Compass FAQ](https://edehr.gitbook.io/edehr-compass/community/compass-faq) and [Glossary](glossary.md)
