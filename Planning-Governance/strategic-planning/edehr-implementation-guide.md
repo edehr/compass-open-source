@@ -94,7 +94,7 @@ Hold this session with your provider (hosted edition) or with your internal tech
 * Hands-on practice in campus labs
 
 {% hint style="success" %}
-**How BCIT does it.** BCIT's student pre-work is a short RISE module, and class time uses a virtual escape room or a seek-and-find activity.
+**How BCIT does it.** BCIT's student pre-work is a short RISE module, and class time uses a virtual escape room or a seek-and-find activity. See [Student orientation](https://edehr.gitbook.io/edehr-compass/educational-implementation/student-orientation).
 {% endhint %}
 
 ## 5. Ongoing Support & Evaluation
@@ -114,6 +114,8 @@ Hold this session with your provider (hosted edition) or with your internal tech
 ## Additional Resources
 
 * [Implementation timeline](implementation-timeline.md)
+* [Faculty orientation](https://edehr.gitbook.io/edehr-compass/educational-implementation/faculty-orientation)
+* [Student orientation](https://edehr.gitbook.io/edehr-compass/educational-implementation/student-orientation)
 
 ***
 
