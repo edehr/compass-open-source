@@ -1,63 +1,46 @@
-# Community Engagement
+---
+description: How the Compass community model works and how to contribute.
+---
 
-## Building a Shared Resource Together
+# Community engagement
 
-EdEHR Compass is designed to be more than a static reference guide — it's intended to grow and improve through contributions from educators, administrators, and institutions across British Columbia and beyond. This page explains how the community engagement model works and how you can get involved.
+## Building a shared resource together
 
-## Why Community Matters
+EdEHR Compass is meant to grow through contributions from educators, administrators and institutions, in British Columbia and beyond. This page explains how the community model works.
 
-The long-term vision for EdEHR Compass is a community-maintained resource where educators across institutions share knowledge, best practices, educational materials, patient cases, and clinical simulations. Without ongoing contributions from the broader community, Compass risks becoming a snapshot in time rather than a living, evolving resource.
+## Why community matters
 
-That said, Compass is designed to be sustainable even with modest community participation. The BCIT governance team maintains it as a curated resource, but it becomes significantly richer as more institutions contribute their experiences and expertise.
+The long-term aim is a community-maintained resource where educators across institutions share knowledge, good practice, teaching materials, patient cases and simulations. Without contributions, Compass would become a snapshot of one institution's experience.
 
-## How to Contribute
+Compass does not depend on community contributions to survive: BCIT's governance team maintains it as a curated resource. It becomes much richer as more institutions add their experience.
 
-### GitBook Contributions
+## How to contribute
 
-Community members can propose and submit content improvements through a structured process:
+### Get in touch
 
-1. Create a GitBook account and request access
-2. Receive onboarding on documentation standards
-3. Discuss major proposals in designated planning channels
-4. Create or edit content using GitBook's editor
-5. Submit for review before publication
+The simplest way to contribute is to get in touch with the Compass governance team. Whether you have a small correction, new material or your institution's experience to share, tell the team what you have in mind and they will work with you on how best to include it. The team reviews every contribution before it is published.
 
-All contributions are reviewed by the governance team to ensure quality, accuracy, and appropriate generalization across institutional contexts.
+See [Get involved with Compass](get-involved-with-compass.md) for contacts.
 
-### Case Builder Track
+### Sharing patient cases
 
-There is a specialized pathway for educators who create patient scenarios and clinical simulations within EdEHR. Submitted cases go through a peer review process that evaluates educational value, clinical accuracy, technical implementation, and accessibility.
+If you have patient cases or simulations you would like to share with other institutions, contact the governance team (see [Get involved](get-involved-with-compass.md)). A more formal route for sharing cases may follow as the community grows.
 
-This is a meaningful way for educators to contribute directly to the shared case library, helping other institutions benefit from proven educational scenarios.
+## Community guidelines
 
-## Community Guidelines
+Contributors are asked to:
 
-The community operates under an established framework that includes:
+* collaborate respectfully;
+* follow the existing style of Compass, including the edition labels and the "How BCIT does it" example boxes; and
+* expect credit through attribution and the [Contributors](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/contributors) page.
 
-* A **code of conduct** setting expectations for respectful, productive collaboration
-* **Content standards** ensuring consistency and quality across contributions
-* A **recognition system** providing attribution on contributed pages
+## Communication
 
-## Communication Channels
+The contribution process does not depend on any one chat platform. For now, the best way to take part is to contact the governance team directly (see [Get involved](get-involved-with-compass.md)).
 
-Establishing a dedicated community communication platform has been an active area of work. The team is exploring several options to support ongoing discussion and collaboration:
+## Key takeaways
 
-* A **community forum** for sharing and discussion, developed in coordination with EdEHR Technologies
-* **EdEHR Technologies' Slack workspace** as a near-term communication channel for contributors and institutional partners
-
-The contribution infrastructure (GitBook workflows, guidelines, code of conduct, peer review processes) is fully built and functions independently of any single communication platform. Regardless of which communication solution is ultimately adopted, the pathways for contributing to Compass remain available.
-
-## Getting Started
-
-Barriers to entry have been kept deliberately low. EdEHR Compass is freely accessible, and the contribution pathway is fully documented. Whether you want to suggest a small correction, contribute a case study, or share implementation lessons from your institution, there is a place for your input.
-
-The governance team monitors community engagement through key indicators reviewed at each semi-annual meeting, including active community members, contribution submissions, institutional participation, and growth in the case library.
-
-## Key Takeaways
-
-* **EdEHR Compass welcomes contributions** from educators, administrators, and institutions across the post-secondary sector.
-* **A structured contribution process** through GitBook ensures quality and consistency.
-* **The Case Builder Track** provides a specialized pathway for educators creating clinical simulations.
-* **Community guidelines and a code of conduct** set clear expectations for participation.
-* **Communication infrastructure** is actively being developed, with options including a community forum and Slack workspace.
-* **You don't need to be an expert** to contribute — even small improvements and corrections are valuable.
+* Compass welcomes contributions from educators, administrators and institutions.
+* Contribute by getting in touch with the Compass governance team; every change is reviewed.
+* To share patient cases, contact the governance team.
+* You do not need to be an expert: small corrections are valuable too.

@@ -1,108 +1,63 @@
-# Get Involved with Compass
+---
+description: >-
+  How to suggest a change, contribute content or share a case, and who to
+  contact.
+---
 
-EdEHR Compass is our community-maintained GitBook documentation wiki. Here's how you can contribute to this valuable knowledge resource.
+# Get involved with Compass
 
-### What is Compass?
+Compass is an open guide, and contributions from the EdEHR community keep it accurate and useful. Here is how to take part.
 
-Compass serves as the central knowledge repository for EdEHR, containing:
+## Contacts
 
-* Planning & Governance
-* Legal & Compliance Information
-* Educational Implementation guides
-* Best practices
-* User Guides
-  * Faculty
-  * Student
-  * Course Designers
-* Case building tutorials
-* Educational resources
+For questions about Compass, or to contribute, contact the Compass governance team at BCIT:
 
-As an open documentation project, we welcome contributions from the EdEHR community to keep Compass accurate, comprehensive, and useful.
+* **Justin Woodman**
+* **Emily Tang**
 
-### Request Access
+Institutions evaluating EdEHR are welcome to contact Justin Woodman, Digital Health, BCIT, at [justin\_woodman@bcit.ca](mailto:justin_woodman@bcit.ca).
 
-To become a Compass contributor:
+***
 
-1. **Create a GitBook Account**: Sign up at [gitbook.com](https://gitbook.com) if you don't already have an account
-2. **Request Access**: Contact EdEHR Technologies with:
-   * Your name
-   * Your GitBook username
-   * Your institutional affiliation (if applicable)
-   * Areas of expertise
-   * How you'd like to contribute
-3. **Complete Onboarding**: Once approved, you'll receive:
-   * An invitation to join the Compass GitBook space
-   * Brief contributor orientation
-   * Introduction to our documentation standards
+## Ways to contribute
 
-### Contributor Guidelines
+| You want to...                            | Do this                                                                                                  |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Report an error or a broken link          | Tell the governance team                                                                                 |
+| Suggest a change or a new page            | Tell the governance team what you have in mind                                                           |
+| Share a patient case or teaching material | Contact the governance team (see [Sharing patient cases](community-engagement.md#sharing-patient-cases)) |
+| Help keep a section current               | Offer to be a page owner (see below)                                                                     |
 
-#### Content Standards
+## How to get started
 
-* Use clear, concise language accessible to all users
-* Follow our documentation style guide
-* Include screenshots or diagrams where helpful
-* Organize content logically with appropriate headings
-* Maintain a neutral, instructional tone
+Get in touch with the Compass governance team. Tell us who you are, your institution, and what you would like to add or change. The team will work with you on the best way to include it, and will help with Compass's structure and writing standards.
 
-#### Contribution Process
+## Writing standards
 
-1. **Identify Needs**: Find documentation gaps or outdated content
-2. **Propose Changes**: For major additions, create a proposal through the designated community channels
-3. **Make Edits**: Update or create content in the GitBook editor
-4. **Submit for Review**: Your changes will be reviewed by a documentation maintainer
-5. **Iterate**: Respond to feedback and refine your contribution
-6. **Publication**: Approved changes become part of the official documentation
+* Use clear, plain language, and Canadian spelling.
+* Say which edition a statement applies to: _hosted edition_ or _open-source edition_.
+* Label one institution's practice as an example, using a "How \[institution] does it" box.
+* Do not include pricing, sales language or personal contact details other than the published Compass contacts.
+* Give every image descriptive alt text, and every page one main heading with headings in order.
+* Cite sources for facts and figures.
+* Never include real patient information.
 
-### Basic GitBook Skills
+## The contribution process
 
-#### Editing Pages
+1. **Identify a need:** a gap, an error or out-of-date content.
+2. **Get in touch** with the governance team about your idea.
+3. **Work on it together:** send your text or material, or draft it with the team.
+4. **Review:** a member of the governance team reviews every change.
+5. **Respond to feedback** and refine.
+6. **Publication:** approved changes go live.
 
-1. Navigate to the page you want to edit
-2. Click the "Edit" button in the top right corner
-3. Make your changes using the visual editor or Markdown
-4. Add a descriptive comment about your changes
-5. Click "Submit for Review"
+## Page owners and reviewers
 
-#### Creating New Pages
+* **Page owners** keep a section up to date and flag changes needed after updates to EdEHR or to practice standards.
+* **Reviewers** help the governance team check contributions.
 
-1. Navigate to the appropriate section
-2. Click the "+" button to add a new page
-3. Give your page a descriptive title
-4. Add content using the editor
-5. Use consistent formatting with other pages
-6. Submit for review
+If you would like either role, contact the governance team.
 
-#### Adding Images
+## Recognition
 
-1. Click the image icon in the editor toolbar
-2. Upload your image or drag and drop
-3. Add descriptive alt text for accessibility
-4. Position and resize as needed
-
-#### Creating Links
-
-1. Highlight the text you want to link
-2. Click the link icon in the toolbar
-3. For internal links, select the destination page
-4. For external links, paste the URL
-5. Add a title attribute for accessibility
-
-### Documentation Maintenance
-
-#### Page Ownership
-
-Consider becoming a "page owner" responsible for keeping specific sections up-to-date. View available pages.
-
-#### Reviewing Contributions
-
-Experienced contributors can join our reviewer team to help maintain quality standards. Apply here.
-
-### Recognition
-
-Contributors to Compass are recognized through:
-
-* Attribution on pages you create or substantially edit
-* Listing on our Compass Contributors page
-
-For more information about how to get involved with the EdEHR community, see the [Community Engagement](community-engagement.md) page.
+Contributors are recognised by attribution on the pages they create or substantially edit, and on the [Contributors](https://edehr.gitbook.io/edehr-compass/legal-and-compliance/contributors) page.

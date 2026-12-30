@@ -1,5 +1,7 @@
 # Table of contents
 
-* [Community Home](README.md)
-* [Community Engagement](community-engagement.md)
-* [Get Involved with Compass](get-involved-with-compass.md)
+* [Community home](README.md)
+* [Get involved with Compass](get-involved-with-compass.md)
+* [Community engagement](community-engagement.md)
+* [Compass governance](compass-governance.md)
+* [Compass FAQ](compass-faq.md)
