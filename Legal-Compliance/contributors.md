@@ -28,4 +28,4 @@ When attributing EdEHR Compass content under the CC BY-SA 4.0 licence, use:
 
 ## Being added
 
-Compass's source files are in the public repository [github.com/edehr/compass-open-source](https://github.com/edehr/compass-open-source), which is synced with this site. To add yourself after contributing, open a pull request updating this page, or ask the Compass governance team to add you (see [Get involved](https://edehr.gitbook.io/edehr-compass/community/get-involved-with-compass)).
+If you have contributed and would like to be listed, get in touch with the Compass governance team (see [Get involved](https://edehr.gitbook.io/edehr-compass/community/get-involved-with-compass)).
