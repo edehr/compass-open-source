@@ -6,7 +6,7 @@ description: >-
 
 # Troubleshooting & FAQ
 
-Quick answers to the problems simulation technologists meet most often. For questions about Compass itself, see the [Compass FAQ](https://edehr.gitbook.io/edehr-compass/resources/compass-faq).
+Quick answers to the problems simulation technologists meet most often. For questions about Compass itself, see the [Compass FAQ](https://edehr.gitbook.io/edehr-compass/community/compass-faq).
 
 ***
 
